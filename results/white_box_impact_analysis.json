@@ -1,0 +1,244 @@
+{
+  "generated_utc": "2026-11-22T14:16:03+00:00",
+  "substation_architecture": {
+    "185.175.0.5": "Bus / Transformer IED",
+    "185.175.0.8": "Generation Protection IED",
+    "185.175.0.4": "Feeder Switchgear IED"
+  },
+  "total_packets_mined": 216716,
+  "cross_ied_invariants_mined": 0,
+  "mean_scale_normalized_reduction_pct": 41.71,
+  "mean_sensor_channel_reduction_pct": 83.42,
+  "max_channel_reduction_pct": 83.64,
+  "registers_evaluated": [
+    {
+      "device_ip": "185.175.0.4",
+      "device_role": "Feeder Switchgear IED",
+      "register": 8,
+      "register_label": "Holding Reg 8 (FC 3)",
+      "clean_envelope": "[1.0, 16.0]",
+      "legacy_stealth_deviation": 15.0,
+      "our_stealth_deviation": 15.0,
+      "attack_surface_reduction_pct": 0.0,
+      "constraint_type": "univariate_envelope",
+      "max_slew_rate_limit": 2.0,
+      "min_time_to_impact_s": 7.5
+    },
+    {
+      "device_ip": "185.175.0.4",
+      "device_role": "Feeder Switchgear IED",
+      "register": 30008,
+      "register_label": "Input Reg 8 (FC 4)",
+      "clean_envelope": "[0.0, 13019.0]",
+      "legacy_stealth_deviation": 13019.0,
+      "our_stealth_deviation": 2164.0,
+      "attack_surface_reduction_pct": 83.38,
+      "constraint_type": "causal_actuator_sensor",
+      "max_slew_rate_limit": 3191.74,
+      "min_time_to_impact_s": 0.678
+    },
+    {
+      "device_ip": "185.175.0.5",
+      "device_role": "Bus / Transformer IED",
+      "register": 35,
+      "register_label": "Holding Reg 35 (FC 3)",
+      "clean_envelope": "[2.0, 16.0]",
+      "legacy_stealth_deviation": 14.0,
+      "our_stealth_deviation": 14.0,
+      "attack_surface_reduction_pct": 0.0,
+      "constraint_type": "univariate_envelope",
+      "max_slew_rate_limit": 2.0,
+      "min_time_to_impact_s": 7.0
+    },
+    {
+      "device_ip": "185.175.0.5",
+      "device_role": "Bus / Transformer IED",
+      "register": 30005,
+      "register_label": "Input Reg 5 (FC 4)",
+      "clean_envelope": "[0.0, 13060.0]",
+      "legacy_stealth_deviation": 13060.0,
+      "our_stealth_deviation": 2137.0,
+      "attack_surface_reduction_pct": 83.64,
+      "constraint_type": "causal_actuator_sensor",
+      "max_slew_rate_limit": 3205.63,
+      "min_time_to_impact_s": 0.6666
+    },
+    {
+      "device_ip": "185.175.0.8",
+      "device_role": "Generation Protection IED",
+      "register": 8,
+      "register_label": "Holding Reg 8 (FC 3)",
+      "clean_envelope": "[1.0, 16.0]",
+      "legacy_stealth_deviation": 15.0,
+      "our_stealth_deviation": 15.0,
+      "attack_surface_reduction_pct": 0.0,
+      "constraint_type": "univariate_envelope",
+      "max_slew_rate_limit": 2.0,
+      "min_time_to_impact_s": 7.5
+    },
+    {
+      "device_ip": "185.175.0.8",
+      "device_role": "Generation Protection IED",
+      "register": 30008,
+      "register_label": "Input Reg 8 (FC 4)",
+      "clean_envelope": "[0.0, 12896.0]",
+      "legacy_stealth_deviation": 12896.0,
+      "our_stealth_deviation": 2161.0,
+      "attack_surface_reduction_pct": 83.24,
+      "constraint_type": "causal_actuator_sensor",
+      "max_slew_rate_limit": 3163.95,
+      "min_time_to_impact_s": 0.683
+    }
+  ],
+  "empirical_attack_studies": {
+    "bus_transformer_ied": {
+      "ip": "185.175.0.5",
+      "di_addr": 5,
+      "di_state": false,
+      "reg_addr": 5,
+      "register_label": "Input Reg 5 (FC 4)",
+      "injected_value": 4500.0,
+      "rules_alerts": 0,
+      "rules_status": "BLIND (EVADED)",
+      "fsm_alerts": 0,
+      "fsm_status": "BLIND (EVADED)",
+      "inv_alerts": 1,
+      "inv_status": "DETECTED (CONFIRMED)",
+      "inv_alert_type": "alt-act-sens-100-8e0a50"
+    },
+    "generation_protection_ied": {
+      "ip": "185.175.0.8",
+      "di_addr": 8,
+      "di_state": true,
+      "reg_addr": 8,
+      "register_label": "Input Reg 8 (FC 4)",
+      "injected_value": 5000.0,
+      "rules_alerts": 0,
+      "rules_status": "BLIND (EVADED)",
+      "fsm_alerts": 0,
+      "fsm_status": "BLIND (EVADED)",
+      "inv_alerts": 1,
+      "inv_status": "DETECTED (CONFIRMED)",
+      "inv_alert_type": "alt-act-sens-200-687c99"
+    },
+    "feeder_switchgear_ied": {
+      "ip": "185.175.0.4",
+      "di_addr": 8,
+      "di_state": false,
+      "reg_addr": 8,
+      "register_label": "Input Reg 8 (FC 4)",
+      "injected_value": 0.0,
+      "rules_alerts": 0,
+      "rules_status": "BLIND (EVADED)",
+      "fsm_alerts": 0,
+      "fsm_status": "BLIND (EVADED)",
+      "inv_alerts": 1,
+      "inv_status": "DETECTED (CONFIRMED)",
+      "inv_alert_type": "alt-act-sens-300-4db925"
+    }
+  },
+  "multi_step_reachability_urbina_ccs16": {
+    "185.175.0.4:Holding Reg 8 (FC 3)": {
+      "legacy_delta": 15.0,
+      "steady_state_delta": 15.0,
+      "slew_max": 2.0,
+      "has_predictor": false,
+      "horizon_reachability": {
+        "T_1s": 2.0,
+        "T_5s": 10.0,
+        "T_10s": 15.0,
+        "T_30s": 15.0,
+        "T_60s": 15.0,
+        "T_120s": 15.0,
+        "T_300s": 15.0
+      }
+    },
+    "185.175.0.4:Input Reg 8 (FC 4)": {
+      "legacy_delta": 13019.0,
+      "steady_state_delta": 2164.0,
+      "slew_max": 3191.74,
+      "has_predictor": true,
+      "horizon_reachability": {
+        "T_1s": 2169.0,
+        "T_5s": 2169.0,
+        "T_10s": 2166.5,
+        "T_30s": 2164.83,
+        "T_60s": 2164.42,
+        "T_120s": 2164.21,
+        "T_300s": 2164.08
+      }
+    },
+    "185.175.0.5:Holding Reg 35 (FC 3)": {
+      "legacy_delta": 14.0,
+      "steady_state_delta": 14.0,
+      "slew_max": 2.0,
+      "has_predictor": false,
+      "horizon_reachability": {
+        "T_1s": 2.0,
+        "T_5s": 10.0,
+        "T_10s": 14.0,
+        "T_30s": 14.0,
+        "T_60s": 14.0,
+        "T_120s": 14.0,
+        "T_300s": 14.0
+      }
+    },
+    "185.175.0.5:Input Reg 5 (FC 4)": {
+      "legacy_delta": 13060.0,
+      "steady_state_delta": 2137.0,
+      "slew_max": 3205.63,
+      "has_predictor": true,
+      "horizon_reachability": {
+        "T_1s": 2142.0,
+        "T_5s": 2142.0,
+        "T_10s": 2139.5,
+        "T_30s": 2137.83,
+        "T_60s": 2137.42,
+        "T_120s": 2137.21,
+        "T_300s": 2137.08
+      }
+    },
+    "185.175.0.8:Holding Reg 8 (FC 3)": {
+      "legacy_delta": 15.0,
+      "steady_state_delta": 15.0,
+      "slew_max": 2.0,
+      "has_predictor": false,
+      "horizon_reachability": {
+        "T_1s": 2.0,
+        "T_5s": 10.0,
+        "T_10s": 15.0,
+        "T_30s": 15.0,
+        "T_60s": 15.0,
+        "T_120s": 15.0,
+        "T_300s": 15.0
+      }
+    },
+    "185.175.0.8:Input Reg 8 (FC 4)": {
+      "legacy_delta": 12896.0,
+      "steady_state_delta": 2161.0,
+      "slew_max": 3163.95,
+      "has_predictor": true,
+      "horizon_reachability": {
+        "T_1s": 2166.0,
+        "T_5s": 2166.0,
+        "T_10s": 2163.5,
+        "T_30s": 2161.83,
+        "T_60s": 2161.42,
+        "T_120s": 2161.21,
+        "T_300s": 2161.08
+      }
+    }
+  },
+  "held_out_clean_generalization": {
+    "pcap_file": "network-wide-normal-15.pcap",
+    "clean_packets_evaluated": 214127,
+    "packets_by_device": {
+      "185.175.0.4": 71224,
+      "185.175.0.8": 71335,
+      "185.175.0.5": 71568
+    },
+    "duration_hours": 10.14,
+    "false_alarms": 0,
+    "false_alarm_rate_per_hour": 0.0
+  }
+}

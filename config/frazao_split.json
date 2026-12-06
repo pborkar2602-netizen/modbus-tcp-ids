@@ -1,0 +1,569 @@
+{
+  "counts": {
+    "development": 74,
+    "held_out": 66,
+    "total": 140
+  },
+  "files": [
+    {
+      "relative_path": "captures1_v2/clean/eth2dump-clean-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/clean/eth2dump-clean-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/clean/eth2dump-clean-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-15m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-15m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-15m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-1m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-1m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-1m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-30m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-30m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-5m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-5m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/mitm/eth2dump-mitm-change-5m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding-15m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding-1m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding-30m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding-5m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding15m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding15m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding15m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding1m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding1m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding1m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding30m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding30m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding5m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding5m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQuery2Flooding/eth2dump-modbusQuery2Flooding5m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding-15m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding-1m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding-30m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding-5m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding30m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding30m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS-15m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS-1m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS-30m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS-5m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS15m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS15m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS15m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS1m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS1m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS1m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS30m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS30m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS5m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS5m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/pingFloodDDoS/eth2dump-pingFloodDDoS5m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS-15m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS-1m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS-30m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS-5m-12h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS30m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS30m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-0,5h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-1h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-6h_1.pcap",
+      "role": "development"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding30m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding30m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS15m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS15m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS15m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS1m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS1m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS1m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS30m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS30m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS5m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS5m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/pingFloodDDoS/eth2dump-pingFloodDDoS5m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS30m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS30m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding15m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding1m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding30m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding30m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/modbusQueryFlooding/eth2dump-modbusQueryFlooding5m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS15m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS15m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS15m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS1m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS1m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS1m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS30m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS30m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS5m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS5m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/pingFloodDDoS/eth2dump-pingFloodDDoS5m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS15m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS1m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS30m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS30m-6h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-0,5h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-1h_1.pcap",
+      "role": "held_out"
+    },
+    {
+      "relative_path": "captures3/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS5m-6h_1.pcap",
+      "role": "held_out"
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "generated_utc": "2026-11-23T13:14:06+00:00",
+  "runtime_s": 64.2,
+  "oos_clean_duration_h": 10.14,
+  "oos_clean_device_hours": 30.42,
+  "oos_clean_samples": 20549,
+  "oos_clean_false_alarms": 0,
+  "oos_clean_fa_per_h": 0.0,
+  "per_device_fa": {
+    "185.175.0.4": 0,
+    "185.175.0.5": 0,
+    "185.175.0.8": 0
+  },
+  "calibrations": {
+    "185.175.0.4": {
+      "register": 8,
+      "train_samples": 7127,
+      "mean": 11491.67,
+      "std": 57.22,
+      "drift_allowance_sigma": 1.5,
+      "max_clean_train_stat": 2.5,
+      "calibrated_tau": 15.0
+    },
+    "185.175.0.5": {
+      "register": 5,
+      "train_samples": 7231,
+      "mean": 11506.44,
+      "std": 70.91,
+      "drift_allowance_sigma": 1.5,
+      "max_clean_train_stat": 10.0,
+      "calibrated_tau": 15.0
+    },
+    "185.175.0.8": {
+      "register": 8,
+      "train_samples": 4937,
+      "mean": 11489.2,
+      "std": 63.65,
+      "drift_allowance_sigma": 1.5,
+      "max_clean_train_stat": 7.5,
+      "calibrated_tau": 15.0
+    }
+  },
+  "stealth_attack": {
+    "target_device": "185.175.0.5",
+    "target_channel": "Input Reg 5 (FC 4) | DI 5 == False",
+    "regime_conditioned_envelope": [
+      9948.0,
+      12085.0
+    ],
+    "injected_value": 11258.3,
+    "bias_sigma": 3.5,
+    "rules_alerts": 0,
+    "fsm_alerts": 0,
+    "markov_alerts": 0,
+    "stateless_invariant_alerts": 0,
+    "cusum_alerts": 9,
+    "first_detection_cycles": 10,
+    "first_detection_delay_s": 45.02
+  },
+  "sensitivity_sweep": [
+    {
+      "drift_allowance_b": 1.0,
+      "safety_factor_eta": 1.25,
+      "calibrated_tau": 42.79,
+      "oos_clean_fa": 4,
+      "oos_fa_per_h": 0.3945,
+      "detected_stealth": true,
+      "detection_cycles": 19,
+      "detection_delay_s": 95.0
+    },
+    {
+      "drift_allowance_b": 1.0,
+      "safety_factor_eta": 1.35,
+      "calibrated_tau": 46.21,
+      "oos_clean_fa": 3,
+      "oos_fa_per_h": 0.2959,
+      "detected_stealth": true,
+      "detection_cycles": 20,
+      "detection_delay_s": 100.0
+    },
+    {
+      "drift_allowance_b": 1.0,
+      "safety_factor_eta": 1.5,
+      "calibrated_tau": 51.34,
+      "oos_clean_fa": 3,
+      "oos_fa_per_h": 0.2959,
+      "detected_stealth": true,
+      "detection_cycles": 22,
+      "detection_delay_s": 110.0
+    },
+    {
+      "drift_allowance_b": 1.0,
+      "safety_factor_eta": 2.0,
+      "calibrated_tau": 68.46,
+      "oos_clean_fa": 2,
+      "oos_fa_per_h": 0.1973,
+      "detected_stealth": true,
+      "detection_cycles": 29,
+      "detection_delay_s": 145.0
+    },
+    {
+      "drift_allowance_b": 1.5,
+      "safety_factor_eta": 1.25,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 10,
+      "detection_delay_s": 50.0
+    },
+    {
+      "drift_allowance_b": 1.5,
+      "safety_factor_eta": 1.35,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 10,
+      "detection_delay_s": 50.0
+    },
+    {
+      "drift_allowance_b": 1.5,
+      "safety_factor_eta": 1.5,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 10,
+      "detection_delay_s": 50.0
+    },
+    {
+      "drift_allowance_b": 1.5,
+      "safety_factor_eta": 2.0,
+      "calibrated_tau": 20.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 12,
+      "detection_delay_s": 60.0
+    },
+    {
+      "drift_allowance_b": 1.75,
+      "safety_factor_eta": 1.25,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 11,
+      "detection_delay_s": 55.0
+    },
+    {
+      "drift_allowance_b": 1.75,
+      "safety_factor_eta": 1.35,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 11,
+      "detection_delay_s": 55.0
+    },
+    {
+      "drift_allowance_b": 1.75,
+      "safety_factor_eta": 1.5,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 11,
+      "detection_delay_s": 55.0
+    },
+    {
+      "drift_allowance_b": 1.75,
+      "safety_factor_eta": 2.0,
+      "calibrated_tau": 18.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 12,
+      "detection_delay_s": 60.0
+    },
+    {
+      "drift_allowance_b": 2.0,
+      "safety_factor_eta": 1.25,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 12,
+      "detection_delay_s": 60.0
+    },
+    {
+      "drift_allowance_b": 2.0,
+      "safety_factor_eta": 1.35,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 12,
+      "detection_delay_s": 60.0
+    },
+    {
+      "drift_allowance_b": 2.0,
+      "safety_factor_eta": 1.5,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 12,
+      "detection_delay_s": 60.0
+    },
+    {
+      "drift_allowance_b": 2.0,
+      "safety_factor_eta": 2.0,
+      "calibrated_tau": 16.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 13,
+      "detection_delay_s": 65.0
+    },
+    {
+      "drift_allowance_b": 2.5,
+      "safety_factor_eta": 1.25,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 17,
+      "detection_delay_s": 85.0
+    },
+    {
+      "drift_allowance_b": 2.5,
+      "safety_factor_eta": 1.35,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 17,
+      "detection_delay_s": 85.0
+    },
+    {
+      "drift_allowance_b": 2.5,
+      "safety_factor_eta": 1.5,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 17,
+      "detection_delay_s": 85.0
+    },
+    {
+      "drift_allowance_b": 2.5,
+      "safety_factor_eta": 2.0,
+      "calibrated_tau": 15.0,
+      "oos_clean_fa": 0,
+      "oos_fa_per_h": 0.0,
+      "detected_stealth": true,
+      "detection_cycles": 17,
+      "detection_delay_s": 85.0
+    }
+  ],
+  "bias_magnitude_sweep": [
+    {
+      "bias_sigma": 0.5,
+      "bias_counts": 35.5,
+      "expected_drift": "zero/negative (deadband)",
+      "detection_probability": 0.0,
+      "mean_detection_cycles": null,
+      "std_detection_cycles": 0.0,
+      "mean_detection_delay_s": null,
+      "theoretical_delay_cycles": null
+    },
+    {
+      "bias_sigma": 1.0,
+      "bias_counts": 70.9,
+      "expected_drift": "zero/negative (deadband)",
+      "detection_probability": 0.0,
+      "mean_detection_cycles": null,
+      "std_detection_cycles": 0.0,
+      "mean_detection_delay_s": null,
+      "theoretical_delay_cycles": null
+    },
+    {
+      "bias_sigma": 1.5,
+      "bias_counts": 106.4,
+      "expected_drift": "zero/negative (deadband)",
+      "detection_probability": 0.53,
+      "mean_detection_cycles": 52.1,
+      "std_detection_cycles": 24.2,
+      "mean_detection_delay_s": 260.5,
+      "theoretical_delay_cycles": null
+    },
+    {
+      "bias_sigma": 1.75,
+      "bias_counts": 124.1,
+      "expected_drift": "positive (deterministic alarm)",
+      "detection_probability": 0.73,
+      "mean_detection_cycles": 42.8,
+      "std_detection_cycles": 26.5,
+      "mean_detection_delay_s": 214.0,
+      "theoretical_delay_cycles": 62.0
+    },
+    {
+      "bias_sigma": 2.0,
+      "bias_counts": 141.8,
+      "expected_drift": "positive (deterministic alarm)",
+      "detection_probability": 0.83,
+      "mean_detection_cycles": 32.3,
+      "std_detection_cycles": 21.0,
+      "mean_detection_delay_s": 161.5,
+      "theoretical_delay_cycles": 32.0
+    },
+    {
+      "bias_sigma": 2.5,
+      "bias_counts": 177.3,
+      "expected_drift": "positive (deterministic alarm)",
+      "detection_probability": 0.93,
+      "mean_detection_cycles": 21.8,
+      "std_detection_cycles": 17.4,
+      "mean_detection_delay_s": 109.0,
+      "theoretical_delay_cycles": 17.0
+    },
+    {
+      "bias_sigma": 3.0,
+      "bias_counts": 212.7,
+      "expected_drift": "positive (deterministic alarm)",
+      "detection_probability": 1.0,
+      "mean_detection_cycles": 14.1,
+      "std_detection_cycles": 7.9,
+      "mean_detection_delay_s": 70.5,
+      "theoretical_delay_cycles": 12.0
+    },
+    {
+      "bias_sigma": 3.5,
+      "bias_counts": 248.2,
+      "expected_drift": "positive (deterministic alarm)",
+      "detection_probability": 1.0,
+      "mean_detection_cycles": 10.1,
+      "std_detection_cycles": 2.9,
+      "mean_detection_delay_s": 50.5,
+      "theoretical_delay_cycles": 9.5
+    },
+    {
+      "bias_sigma": 4.0,
+      "bias_counts": 283.6,
+      "expected_drift": "positive (deterministic alarm)",
+      "detection_probability": 1.0,
+      "mean_detection_cycles": 8.7,
+      "std_detection_cycles": 1.4,
+      "mean_detection_delay_s": 43.5,
+      "theoretical_delay_cycles": 8.0
+    },
+    {
+      "bias_sigma": 5.0,
+      "bias_counts": 354.6,
+      "expected_drift": "positive (deterministic alarm)",
+      "detection_probability": 1.0,
+      "mean_detection_cycles": 7.6,
+      "std_detection_cycles": 0.5,
+      "mean_detection_delay_s": 38.0,
+      "theoretical_delay_cycles": 6.3
+    }
+  ]
+}

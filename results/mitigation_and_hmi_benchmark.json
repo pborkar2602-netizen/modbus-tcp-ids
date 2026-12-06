@@ -1,0 +1,428 @@
+{
+  "generated_utc": "2026-12-06T07:06:44+00:00",
+  "elapsed_s": 25.81,
+  "cic_compromised_hmi_no_r1": {
+    "totals": {
+      "rule_v1": {
+        "label": "Rules v1 (With R1)",
+        "tp_episodes": 1307,
+        "covered_episodes": 1307,
+        "overall_recall_pct": 100.0
+      },
+      "fsm_prod": {
+        "label": "FSM Only",
+        "tp_episodes": 906,
+        "covered_episodes": 1307,
+        "overall_recall_pct": 69.32
+      },
+      "combined_payload_timing": {
+        "label": "Stateless Rules+FSM (No-R1)",
+        "tp_episodes": 1143,
+        "covered_episodes": 1307,
+        "overall_recall_pct": 87.45
+      },
+      "step3_correlated_no_r1": {
+        "label": "Full Correlated (No-R1)",
+        "tp_episodes": 1305,
+        "covered_episodes": 1307,
+        "overall_recall_pct": 99.85
+      },
+      "step3_correlated": {
+        "label": "Full Correlated (With R1)",
+        "tp_episodes": 1307,
+        "covered_episodes": 1307,
+        "overall_recall_pct": 100.0
+      }
+    },
+    "by_class": {
+      "baseline_replay": {
+        "episodes_covered": 199,
+        "rule_v1": {
+          "tp": 199,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0
+        },
+        "fsm_prod": {
+          "tp": 119,
+          "recall_pct": 59.8,
+          "median_ttd_s": 0.0
+        },
+        "combined_payload_timing": {
+          "tp": 122,
+          "recall_pct": 61.31,
+          "median_ttd_s": 0.0
+        },
+        "step3_correlated_no_r1": {
+          "tp": 198,
+          "recall_pct": 99.5,
+          "median_ttd_s": 0.0
+        },
+        "step3_correlated": {
+          "tp": 199,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0
+        }
+      },
+      "brute_force_write": {
+        "episodes_covered": 211,
+        "rule_v1": {
+          "tp": 211,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0006
+        },
+        "fsm_prod": {
+          "tp": 209,
+          "recall_pct": 99.05,
+          "median_ttd_s": 0.0005
+        },
+        "combined_payload_timing": {
+          "tp": 211,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0005
+        },
+        "step3_correlated_no_r1": {
+          "tp": 211,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0005
+        },
+        "step3_correlated": {
+          "tp": 211,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0005
+        }
+      },
+      "delay_response": {
+        "episodes_covered": 50,
+        "rule_v1": {
+          "tp": 50,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0
+        },
+        "fsm_prod": {
+          "tp": 0,
+          "recall_pct": 0.0,
+          "median_ttd_s": null
+        },
+        "combined_payload_timing": {
+          "tp": 4,
+          "recall_pct": 8.0,
+          "median_ttd_s": 0.0
+        },
+        "step3_correlated_no_r1": {
+          "tp": 50,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0
+        },
+        "step3_correlated": {
+          "tp": 50,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0
+        }
+      },
+      "false_data_injection": {
+        "episodes_covered": 54,
+        "rule_v1": {
+          "tp": 54,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0
+        },
+        "fsm_prod": {
+          "tp": 0,
+          "recall_pct": 0.0,
+          "median_ttd_s": null
+        },
+        "combined_payload_timing": {
+          "tp": 53,
+          "recall_pct": 98.15,
+          "median_ttd_s": 0.001
+        },
+        "step3_correlated_no_r1": {
+          "tp": 54,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0
+        },
+        "step3_correlated": {
+          "tp": 54,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0
+        }
+      },
+      "frame_stacking": {
+        "episodes_covered": 176,
+        "rule_v1": {
+          "tp": 176,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0004
+        },
+        "fsm_prod": {
+          "tp": 175,
+          "recall_pct": 99.43,
+          "median_ttd_s": 0.0006
+        },
+        "combined_payload_timing": {
+          "tp": 175,
+          "recall_pct": 99.43,
+          "median_ttd_s": 0.0006
+        },
+        "step3_correlated_no_r1": {
+          "tp": 175,
+          "recall_pct": 99.43,
+          "median_ttd_s": 0.0003
+        },
+        "step3_correlated": {
+          "tp": 176,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0003
+        }
+      },
+      "length_manipulation": {
+        "episodes_covered": 177,
+        "rule_v1": {
+          "tp": 177,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0003
+        },
+        "fsm_prod": {
+          "tp": 8,
+          "recall_pct": 4.52,
+          "median_ttd_s": 0.0
+        },
+        "combined_payload_timing": {
+          "tp": 177,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0007
+        },
+        "step3_correlated_no_r1": {
+          "tp": 177,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0002
+        },
+        "step3_correlated": {
+          "tp": 177,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0002
+        }
+      },
+      "payload_injection": {
+        "episodes_covered": 156,
+        "rule_v1": {
+          "tp": 156,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0004
+        },
+        "fsm_prod": {
+          "tp": 111,
+          "recall_pct": 71.15,
+          "median_ttd_s": 0.0006
+        },
+        "combined_payload_timing": {
+          "tp": 117,
+          "recall_pct": 75.0,
+          "median_ttd_s": 0.0006
+        },
+        "step3_correlated_no_r1": {
+          "tp": 156,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0004
+        },
+        "step3_correlated": {
+          "tp": 156,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0004
+        }
+      },
+      "query_flooding": {
+        "episodes_covered": 182,
+        "rule_v1": {
+          "tp": 182,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.001
+        },
+        "fsm_prod": {
+          "tp": 182,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0013
+        },
+        "combined_payload_timing": {
+          "tp": 182,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0013
+        },
+        "step3_correlated_no_r1": {
+          "tp": 182,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0007
+        },
+        "step3_correlated": {
+          "tp": 182,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0007
+        }
+      },
+      "reconnaissance": {
+        "episodes_covered": 102,
+        "rule_v1": {
+          "tp": 102,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0005
+        },
+        "fsm_prod": {
+          "tp": 102,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0005
+        },
+        "combined_payload_timing": {
+          "tp": 102,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0005
+        },
+        "step3_correlated_no_r1": {
+          "tp": 102,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0005
+        },
+        "step3_correlated": {
+          "tp": 102,
+          "recall_pct": 100.0,
+          "median_ttd_s": 0.0005
+        }
+      }
+    },
+    "by_entry_point": {
+      "compromised-ied": {
+        "combined_payload_timing": {
+          "tp": 261,
+          "covered": 423,
+          "recall_pct": 61.7
+        },
+        "step3_correlated_no_r1": {
+          "tp": 423,
+          "covered": 423,
+          "recall_pct": 100.0
+        }
+      },
+      "compromised-scada": {
+        "combined_payload_timing": {
+          "tp": 876,
+          "covered": 876,
+          "recall_pct": 100.0
+        },
+        "step3_correlated_no_r1": {
+          "tp": 876,
+          "covered": 876,
+          "recall_pct": 100.0
+        }
+      },
+      "external": {
+        "combined_payload_timing": {
+          "tp": 6,
+          "covered": 8,
+          "recall_pct": 75.0
+        },
+        "step3_correlated_no_r1": {
+          "tp": 6,
+          "covered": 8,
+          "recall_pct": 75.0
+        }
+      }
+    }
+  },
+  "surgical_mitigation_and_kb": {
+    "protected_assets_discovered": [
+      "185.175.0.4",
+      "185.175.0.5",
+      "185.175.0.8"
+    ],
+    "protected_ied_count": 3,
+    "spoofed_ied_self_dos_attempts": 3,
+    "spoofed_ied_refused_by_interlock": 3,
+    "anti_self_dos_success_pct": 100.0,
+    "primary_scada_ip_tested": "185.175.0.3",
+    "oos_packets_evaluated": 25000,
+    "benign_reads_total": 24958,
+    "benign_reads_allowed": 24958,
+    "benign_read_continuity_pct": 100.0,
+    "rogue_writes_injected": 500,
+    "rogue_writes_blocked": 500,
+    "rogue_write_block_pct": 100.0,
+    "external_quarantine_probes": 8,
+    "external_quarantine_blocked": 8,
+    "gateway_latency_us": {
+      "samples": 24500,
+      "mean": 0.818,
+      "p50": 0.8,
+      "p90": 1.1,
+      "p99": 1.9
+    },
+    "l7_proxy_rtt_us": {
+      "read_samples": 500,
+      "read_p50": 344.4,
+      "read_p99": 1134.5,
+      "exc_samples": 100,
+      "exc_p50": 171.2,
+      "exc_p99": 519.4
+    },
+    "mitre_ics_kb_coverage": {
+      "cic_classes_covered": 9,
+      "cic_classes_total": 9,
+      "internal_taxonomy_count": 13,
+      "mappings": {
+        "baseline_replay": {
+          "attack_type": "replay_attack",
+          "mitre_ics_id": "T0843",
+          "mitre_ics_technique": "Program Download / Frame Replay",
+          "recommended_policy": "SELECTIVE_WRITE_BLOCK"
+        },
+        "brute_force_write": {
+          "attack_type": "unauthorized_write_burst",
+          "mitre_ics_id": "T0836",
+          "mitre_ics_technique": "Modify Parameter",
+          "recommended_policy": "SELECTIVE_WRITE_BLOCK"
+        },
+        "delay_response": {
+          "attack_type": "delay_response",
+          "mitre_ics_id": "T0814",
+          "mitre_ics_technique": "Denial of Service (Timing Manipulation)",
+          "recommended_policy": "FULL_HOST_QUARANTINE"
+        },
+        "false_data_injection": {
+          "attack_type": "false_data_injection",
+          "mitre_ics_id": "T0856",
+          "mitre_ics_technique": "Spoof Reporting Message",
+          "recommended_policy": "SELECTIVE_WRITE_BLOCK"
+        },
+        "frame_stacking": {
+          "attack_type": "length_manipulation",
+          "mitre_ics_id": "T0866",
+          "mitre_ics_technique": "Exploitation of Remote Services",
+          "recommended_policy": "FULL_HOST_QUARANTINE"
+        },
+        "length_manipulation": {
+          "attack_type": "length_manipulation",
+          "mitre_ics_id": "T0866",
+          "mitre_ics_technique": "Exploitation of Remote Services",
+          "recommended_policy": "FULL_HOST_QUARANTINE"
+        },
+        "payload_injection": {
+          "attack_type": "false_data_injection",
+          "mitre_ics_id": "T0856",
+          "mitre_ics_technique": "Spoof Reporting Message",
+          "recommended_policy": "SELECTIVE_WRITE_BLOCK"
+        },
+        "query_flooding": {
+          "attack_type": "dos_flooding",
+          "mitre_ics_id": "T0814",
+          "mitre_ics_technique": "Denial of Service",
+          "recommended_policy": "FULL_HOST_QUARANTINE"
+        },
+        "reconnaissance": {
+          "attack_type": "reconnaissance",
+          "mitre_ics_id": "T0846",
+          "mitre_ics_technique": "Remote System Discovery",
+          "recommended_policy": "SELECTIVE_WRITE_BLOCK"
+        }
+      }
+    },
+    "real_ir5_slice_saved": "E:\\MODBUS\\modbus-ids\\results\\real_normal15_ir5_slice.json"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "generated_utc": "2026-11-23T13:12:31+00:00",
+  "runtime_s": 62.36,
+  "target_channel": "185.175.0.5 IR 5",
+  "clean_evaluation": {
+    "test_duration_h": 10.14,
+    "test_samples": 6864,
+    "urbina_fa": 4,
+    "urbina_fa_per_h": 0.3945,
+    "pasad_fa": 0,
+    "pasad_fa_per_h": 0.0,
+    "our_fa": 0,
+    "our_fa_per_h": 0.0
+  },
+  "switching_transient_evaluation": {
+    "transient_description": "3-cycle load step within regime envelope (delta_z = -18.4 sigma)",
+    "urbina_transient_fa": 3,
+    "pasad_transient_fa": 0,
+    "our_transient_fa": 0
+  },
+  "stealth_attack_sweep": [
+    {
+      "bias_sigma": 1.75,
+      "bias_counts": 124.1,
+      "urbina_delay_cycles": 61,
+      "pasad_delay_cycles": null,
+      "our_delay_cycles": 61,
+      "our_delay_s": 274.5
+    },
+    {
+      "bias_sigma": 2.0,
+      "bias_counts": 141.8,
+      "urbina_delay_cycles": 31,
+      "pasad_delay_cycles": null,
+      "our_delay_cycles": 31,
+      "our_delay_s": 139.5
+    },
+    {
+      "bias_sigma": 2.5,
+      "bias_counts": 177.3,
+      "urbina_delay_cycles": 15,
+      "pasad_delay_cycles": null,
+      "our_delay_cycles": 15,
+      "our_delay_s": 67.5
+    },
+    {
+      "bias_sigma": 3.0,
+      "bias_counts": 212.7,
+      "urbina_delay_cycles": 10,
+      "pasad_delay_cycles": null,
+      "our_delay_cycles": 10,
+      "our_delay_s": 45.0
+    },
+    {
+      "bias_sigma": 3.5,
+      "bias_counts": 248.2,
+      "urbina_delay_cycles": 8,
+      "pasad_delay_cycles": null,
+      "our_delay_cycles": 8,
+      "our_delay_s": 36.0
+    },
+    {
+      "bias_sigma": 4.0,
+      "bias_counts": 283.6,
+      "urbina_delay_cycles": 6,
+      "pasad_delay_cycles": null,
+      "our_delay_cycles": 7,
+      "our_delay_s": 31.5
+    }
+  ]
+}

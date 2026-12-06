@@ -1,0 +1,956 @@
+{
+  "generated_utc": "2026-11-22T20:18:46+00:00",
+  "elapsed_s": 53.42,
+  "clean_test_packets_evaluated": 97072,
+  "clean_false_alarms": 0,
+  "clean_breakdown": {
+    "frazao_1h_packets": 25504,
+    "frazao_1h_false_alarms": 0,
+    "cic_normal15_packets": 71568,
+    "cic_normal15_false_alarms": 0
+  },
+  "scenarios": {
+    "mimicry_cross_register_contradiction": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": true,
+        "alerts": 15,
+        "alert_types": [
+          "pair"
+        ]
+      }
+    },
+    "mimicry_actuator_sensor_desync": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": true,
+        "alerts": 10,
+        "alert_types": [
+          "act",
+          "cusum"
+        ]
+      }
+    },
+    "mimicry_dynamic_inertia_evasion": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": true,
+        "alerts": 13,
+        "alert_types": [
+          "cusum",
+          "slew"
+        ]
+      }
+    },
+    "mimicry_low_and_slow_drift": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": true,
+        "alerts": 2,
+        "alert_types": [
+          "cusum"
+        ]
+      }
+    },
+    "mimicry_slow_ramp": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": true,
+        "alerts": 1,
+        "alert_types": [
+          "cusum"
+        ]
+      }
+    },
+    "mimicry_toggle_freeze_bypass": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": true,
+        "alerts": 2,
+        "alert_types": [
+          "cusum"
+        ]
+      }
+    },
+    "mimicry_transient_window_exploit": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": true,
+        "alerts": 1,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": true,
+        "alerts": 1,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": true,
+        "alerts": 3,
+        "alert_types": [
+          "act"
+        ]
+      }
+    },
+    "mimicry_pulsed_duty_cycle_detected": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": true,
+        "alerts": 1,
+        "alert_types": [
+          "cusum"
+        ]
+      }
+    },
+    "mimicry_pulsed_duty_cycle_evaded": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      }
+    },
+    "mimicry_full_device_co_spoofing": {
+      "Rules Bare": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Rules Frozen v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "FSM baseline-v1": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Markov Sequence Model": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      },
+      "Cross-Register Invariant Monitor (Ours)": {
+        "detected": false,
+        "alerts": 0,
+        "alert_types": []
+      }
+    }
+  },
+  "isolation_breakdown": {
+    "mimicry_cross_register_contradiction": {
+      "pair": 15,
+      "range": 0,
+      "act": 0,
+      "slew": 0,
+      "cusum": 0
+    },
+    "mimicry_actuator_sensor_desync": {
+      "act": 9,
+      "cusum": 1,
+      "range": 0,
+      "pair": 0,
+      "slew": 0
+    },
+    "mimicry_dynamic_inertia_evasion": {
+      "slew": 11,
+      "cusum": 2,
+      "range": 0,
+      "pair": 0,
+      "act": 0
+    },
+    "mimicry_low_and_slow_drift": {
+      "cusum": 2,
+      "range": 0,
+      "pair": 0,
+      "act": 0,
+      "slew": 0
+    },
+    "mimicry_slow_ramp": {
+      "cusum": 1,
+      "range": 0,
+      "pair": 0,
+      "act": 0,
+      "slew": 0
+    },
+    "mimicry_toggle_freeze_bypass": {
+      "cusum": 2,
+      "range": 0,
+      "pair": 0,
+      "act": 0,
+      "slew": 0
+    },
+    "mimicry_transient_window_exploit": {
+      "act": 3,
+      "range": 0,
+      "pair": 0,
+      "slew": 0,
+      "cusum": 0
+    },
+    "mimicry_pulsed_duty_cycle_detected": {
+      "cusum": 1,
+      "range": 0,
+      "pair": 0,
+      "act": 0,
+      "slew": 0
+    },
+    "mimicry_pulsed_duty_cycle_evaded": {
+      "range": 0,
+      "pair": 0,
+      "act": 0,
+      "slew": 0,
+      "cusum": 0
+    },
+    "mimicry_full_device_co_spoofing": {
+      "range": 0,
+      "pair": 0,
+      "act": 0,
+      "slew": 0,
+      "cusum": 0
+    }
+  },
+  "invariants_discovered": {
+    "frazao_unit1": {
+      "unit_id": 1,
+      "univariate": {
+        "400000": {
+          "min_value": 1.0,
+          "max_value": 1.0,
+          "max_slew_rate": 2.0,
+          "mean": 1.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400001": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400002": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400003": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400004": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400005": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400006": {
+          "min_value": 30.0,
+          "max_value": 31.0,
+          "max_slew_rate": 20.34868737677177,
+          "mean": 30.0863,
+          "std": 0.2808,
+          "sample_count": 4382,
+          "fc": 3
+        },
+        "400007": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400008": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400009": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        },
+        "400010": {
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "max_slew_rate": 2.0,
+          "mean": 0.0,
+          "std": 0.0,
+          "sample_count": 3602,
+          "fc": 3
+        }
+      },
+      "pairwise": [
+        {
+          "reg_a": 400000,
+          "reg_b": 400006,
+          "min_diff": -30.0,
+          "max_diff": -29.0,
+          "mean_diff": -29.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400001,
+          "reg_b": 400006,
+          "min_diff": -31.0,
+          "max_diff": -30.0,
+          "mean_diff": -30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400002,
+          "reg_b": 400006,
+          "min_diff": -31.0,
+          "max_diff": -30.0,
+          "mean_diff": -30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400003,
+          "reg_b": 400006,
+          "min_diff": -31.0,
+          "max_diff": -30.0,
+          "mean_diff": -30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400004,
+          "reg_b": 400006,
+          "min_diff": -31.0,
+          "max_diff": -30.0,
+          "mean_diff": -30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400005,
+          "reg_b": 400006,
+          "min_diff": -31.0,
+          "max_diff": -30.0,
+          "mean_diff": -30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400006,
+          "reg_b": 400007,
+          "min_diff": 30.0,
+          "max_diff": 31.0,
+          "mean_diff": 30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400006,
+          "reg_b": 400008,
+          "min_diff": 30.0,
+          "max_diff": 31.0,
+          "mean_diff": 30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400006,
+          "reg_b": 400009,
+          "min_diff": 30.0,
+          "max_diff": 31.0,
+          "mean_diff": 30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        },
+        {
+          "reg_a": 400006,
+          "reg_b": 400010,
+          "min_diff": 30.0,
+          "max_diff": 31.0,
+          "mean_diff": 30.0863,
+          "std_diff": 0.2808,
+          "sample_count": 4382,
+          "dev_a": "",
+          "dev_b": "",
+          "fc_a": 3,
+          "fc_b": 3,
+          "alpha": 1.0,
+          "beta": 0.0,
+          "r_squared": 1.0
+        }
+      ],
+      "actuator_sensor": [
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400000,
+          "min_val": 1.0,
+          "max_val": 1.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400001,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400002,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400003,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400004,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400005,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400007,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400008,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400009,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 30.0,
+          "sensor_reg": 400010,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 4004,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 30.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400000,
+          "min_val": 1.0,
+          "max_val": 1.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400001,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400002,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400003,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400004,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400005,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400007,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400008,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400009,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        },
+        {
+          "actuator_addr": 400006,
+          "actuator_state": 31.0,
+          "sensor_reg": 400010,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 378,
+          "is_coil": false,
+          "actuator_fc": 3,
+          "sensor_fc": 3,
+          "coil_addr": 400006,
+          "coil_state": 31.0
+        }
+      ]
+    },
+    "cic_185_175_0_5": {
+      "unit_id": 1,
+      "univariate": {
+        "400035": {
+          "min_value": 2.0,
+          "max_value": 16.0,
+          "max_slew_rate": 2.0,
+          "mean": 8.5317,
+          "std": 2.4978,
+          "sample_count": 7523,
+          "fc": 3
+        },
+        "300005": {
+          "min_value": 0.0,
+          "max_value": 13060.0,
+          "max_slew_rate": 3205.6329841182805,
+          "mean": 11225.8161,
+          "std": 1775.5364,
+          "sample_count": 7443,
+          "fc": 4
+        }
+      },
+      "pairwise": [],
+      "actuator_sensor": [
+        {
+          "actuator_addr": 100005,
+          "actuator_state": 0.0,
+          "sensor_reg": 300005,
+          "min_val": 9948.0,
+          "max_val": 12085.0,
+          "sample_count": 14477,
+          "is_coil": true,
+          "actuator_fc": 2,
+          "sensor_fc": 4,
+          "coil_addr": 100005,
+          "coil_state": false
+        },
+        {
+          "actuator_addr": 100005,
+          "actuator_state": 1.0,
+          "sensor_reg": 300005,
+          "min_val": 0.0,
+          "max_val": 0.0,
+          "sample_count": 315,
+          "is_coil": true,
+          "actuator_fc": 2,
+          "sensor_fc": 4,
+          "coil_addr": 100005,
+          "coil_state": true
+        }
+      ]
+    }
+  }
+}

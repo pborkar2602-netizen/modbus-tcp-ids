@@ -1,0 +1,173 @@
+{
+  "generated_utc": "2026-11-22T07:16:12+00:00",
+  "total_runtime_s": 461.75,
+  "calibration_source": "captures1_v2 (frozen step1_eval_calibration.json)",
+  "captures2": {
+    "total_files": 33,
+    "overall_rule_v1_recall": 0.3333,
+    "overall_fsm_prod_recall": 0.697,
+    "overall_transport_telemetry_recall": 1.0,
+    "overall_correlated_recall": 1.0,
+    "overall_correlated_no_r1_recall": 1.0,
+    "detected_totals": {
+      "rule_v1": 11,
+      "fsm_prod": 23,
+      "transport_telemetry": 33,
+      "correlated": 33,
+      "correlated_no_r1": 33
+    },
+    "by_scenario": {
+      "modbusQueryFlooding": {
+        "total_files": 11,
+        "rule_v1_detected": 11,
+        "rule_v1_recall": 1.0,
+        "fsm_prod_detected": 11,
+        "fsm_prod_recall": 1.0,
+        "transport_telemetry_detected": 11,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 11,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 11,
+        "correlated_no_r1_recall": 1.0
+      },
+      "pingFloodDDoS": {
+        "total_files": 11,
+        "rule_v1_detected": 0,
+        "rule_v1_recall": 0.0,
+        "fsm_prod_detected": 3,
+        "fsm_prod_recall": 0.2727,
+        "transport_telemetry_detected": 11,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 11,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 11,
+        "correlated_no_r1_recall": 1.0
+      },
+      "tcpSYNFloodDDoS": {
+        "total_files": 11,
+        "rule_v1_detected": 0,
+        "rule_v1_recall": 0.0,
+        "fsm_prod_detected": 9,
+        "fsm_prod_recall": 0.8182,
+        "transport_telemetry_detected": 11,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 11,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 11,
+        "correlated_no_r1_recall": 1.0
+      }
+    }
+  },
+  "captures3": {
+    "total_files": 33,
+    "overall_rule_v1_recall": 0.3333,
+    "overall_fsm_prod_recall": 0.6061,
+    "overall_transport_telemetry_recall": 1.0,
+    "overall_correlated_recall": 1.0,
+    "overall_correlated_no_r1_recall": 1.0,
+    "detected_totals": {
+      "rule_v1": 11,
+      "fsm_prod": 20,
+      "transport_telemetry": 33,
+      "correlated": 33,
+      "correlated_no_r1": 33
+    },
+    "by_scenario": {
+      "modbusQueryFlooding": {
+        "total_files": 11,
+        "rule_v1_detected": 11,
+        "rule_v1_recall": 1.0,
+        "fsm_prod_detected": 11,
+        "fsm_prod_recall": 1.0,
+        "transport_telemetry_detected": 11,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 11,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 11,
+        "correlated_no_r1_recall": 1.0
+      },
+      "pingFloodDDoS": {
+        "total_files": 11,
+        "rule_v1_detected": 0,
+        "rule_v1_recall": 0.0,
+        "fsm_prod_detected": 2,
+        "fsm_prod_recall": 0.1818,
+        "transport_telemetry_detected": 11,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 11,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 11,
+        "correlated_no_r1_recall": 1.0
+      },
+      "tcpSYNFloodDDoS": {
+        "total_files": 11,
+        "rule_v1_detected": 0,
+        "rule_v1_recall": 0.0,
+        "fsm_prod_detected": 7,
+        "fsm_prod_recall": 0.6364,
+        "transport_telemetry_detected": 11,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 11,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 11,
+        "correlated_no_r1_recall": 1.0
+      }
+    }
+  },
+  "combined_held_out": {
+    "total_files": 66,
+    "overall_rule_v1_recall": 0.3333,
+    "overall_fsm_prod_recall": 0.6515,
+    "overall_transport_telemetry_recall": 1.0,
+    "overall_correlated_recall": 1.0,
+    "overall_correlated_no_r1_recall": 1.0,
+    "detected_totals": {
+      "rule_v1": 22,
+      "fsm_prod": 43,
+      "transport_telemetry": 66,
+      "correlated": 66,
+      "correlated_no_r1": 66
+    },
+    "by_scenario": {
+      "modbusQueryFlooding": {
+        "total_files": 22,
+        "rule_v1_detected": 22,
+        "rule_v1_recall": 1.0,
+        "fsm_prod_detected": 22,
+        "fsm_prod_recall": 1.0,
+        "transport_telemetry_detected": 22,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 22,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 22,
+        "correlated_no_r1_recall": 1.0
+      },
+      "pingFloodDDoS": {
+        "total_files": 22,
+        "rule_v1_detected": 0,
+        "rule_v1_recall": 0.0,
+        "fsm_prod_detected": 5,
+        "fsm_prod_recall": 0.2273,
+        "transport_telemetry_detected": 22,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 22,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 22,
+        "correlated_no_r1_recall": 1.0
+      },
+      "tcpSYNFloodDDoS": {
+        "total_files": 22,
+        "rule_v1_detected": 0,
+        "rule_v1_recall": 0.0,
+        "fsm_prod_detected": 16,
+        "fsm_prod_recall": 0.7273,
+        "transport_telemetry_detected": 22,
+        "transport_telemetry_recall": 1.0,
+        "correlated_detected": 22,
+        "correlated_recall": 1.0,
+        "correlated_no_r1_detected": 22,
+        "correlated_no_r1_recall": 1.0
+      }
+    }
+  }
+}

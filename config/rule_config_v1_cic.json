@@ -1,0 +1,26 @@
+{
+  "_provenance": {
+    "dataset": "cic_modbus_2023",
+    "git_commit": "01170ea",
+    "derivation_formula": "threshold = ceil(k * max_observed_clean_metric), with k=2.0 over peak benign burst",
+    "calibration_source": "CIC Modbus 2023 benign normal-13 through normal-17",
+    "date": "2026-11-15",
+    "status": "FROZEN_V1"
+  },
+  "write_burst_window_s": 2.0,
+  "write_burst_max_count": 4,
+  "scan_window_s": 5.0,
+  "scan_max_distinct": 20,
+  "rate_window_s": 2.0,
+  "rate_multiplier": 2.0,
+  "rate_floor_rps": 100.0,
+  "count_retransmissions": false,
+  "alert_cooldown_s": 5.0,
+  "_observed_clean_metrics": {
+    "max_writes_2s": 2,
+    "max_distinct_scan_5s": 10,
+    "max_rps_steady": 6.0,
+    "max_rps_burst": 50.0,
+    "p99_rps": 15.0
+  }
+}

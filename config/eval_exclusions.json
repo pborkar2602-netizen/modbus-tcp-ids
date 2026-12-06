@@ -1,0 +1,19 @@
+{
+  "exclusions": [
+    {
+      "filename": "substation-0.pcap",
+      "reason": "no Modbus traffic (port 1099 Java RMI only); verified by scripts/substation0_reconcile.py",
+      "decision_date": "2026-11-08"
+    },
+    {
+      "filename": "veth291ab9a-15.pcap",
+      "reason": "no overlapping attack-log window at shift 0 (scripts/pcap_log_overlap.py); not labelled benign",
+      "decision_date": "2026-11-13"
+    },
+    {
+      "filename": "substation-16.pcap",
+      "reason": "no overlapping attack-log window at shift 0 (scripts/pcap_log_overlap.py); not labelled benign",
+      "decision_date": "2026-11-13"
+    }
+  ]
+}

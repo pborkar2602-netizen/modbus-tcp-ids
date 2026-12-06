@@ -1,0 +1,155 @@
+/**
+ * Industrial Cybersecurity Design Tokens
+ * Supports Option A (Dark Graphite / Slate-Navy - Default)
+ * and Option B (Warm Alabaster / Deep Teal)
+ * Switched via [data-theme="dark"] and [data-theme="light"] on :root.
+ */
+
+:root,
+:root[data-theme="dark"] {
+  /* Typography Stacks */
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --fs-display: clamp(2.5rem, 5vw, 4rem);
+  --fs-h1: clamp(2rem, 3.5vw, 2.75rem);
+  --fs-h2: clamp(1.5rem, 2.5vw, 2rem);
+  --fs-h3: clamp(1.1rem, 1.5vw, 1.35rem);
+  --fs-body: clamp(0.95rem, 0.9rem + 0.2vw, 1.05rem);
+  --fs-body-sm: clamp(0.85rem, 0.8rem + 0.1vw, 0.9rem);
+  --fs-mono-lg: clamp(1.25rem, 2vw, 1.75rem);
+  --fs-mono: clamp(0.85rem, 0.8rem + 0.15vw, 0.95rem);
+  --fs-mono-sm: clamp(0.75rem, 0.7rem + 0.1vw, 0.82rem);
+  --fs-mono-xs: clamp(0.68rem, 0.64rem + 0.08vw, 0.75rem);
+
+  /* Spacing Scale */
+  --space-gutter: clamp(20px, 5vw, 56px);
+  --space-section: clamp(64px, 6vw, 112px);
+  --space-card: clamp(20px, 2.5vw, 32px);
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Border Radii */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-pill: 999px;
+
+  /* Motion Timing Curves */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-decelerate: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-accelerate: cubic-bezier(0.4, 0, 1, 1);
+
+  /* Motion Durations */
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 600ms;
+  --pulse-alert-period: 3200ms;
+
+  /* OPTION A: Dark Graphite Theme Colors */
+  --bg-base: #0b0e14;
+  --bg-surface: #151a23;
+  --bg-elevated: #1e2430;
+  --bg-console: #0f131a;
+
+  /* Typography Colors */
+  --text-primary: #f0f4fc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #9da8ba;
+  --text-console: #f0f4fc;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(240, 244, 252, 0.08);
+  --border-ui: #64748b;
+  --border-focus: #38bdf8;
+
+  /* Brand & Telemetry Accents */
+  --accent-primary: #38bdf8;
+  --accent-secondary: #818cf8;
+  --accent-glow: rgba(56, 189, 248, 0.15);
+
+  /* Severity Classification Colors (Triad: Color + Icon + Label) */
+  --sev-low: #34d399;
+  --sev-medium: #fbbf24;
+  --sev-high: #fb923c;
+  --sev-critical: #f87171;
+
+  /* Severity Surface Backgrounds */
+  --sev-low-bg: rgba(52, 211, 153, 0.12);
+  --sev-medium-bg: rgba(251, 191, 36, 0.12);
+  --sev-high-bg: rgba(251, 146, 60, 0.12);
+  --sev-critical-bg: rgba(248, 113, 113, 0.15);
+
+  /* 6 Color-Blind-Safe Chart Colors: Okabe & Ito (2008) / Wong (2011) */
+  --chart-series-1: #e69f00;
+  --chart-series-2: #56b4e9;
+  --chart-series-3: #009e73;
+  --chart-series-4: #f0e442;
+  --chart-series-5: #0072b2;
+  --chart-series-6: #d55e00;
+  --chart-mark-stroke: transparent;
+  --chart-mark-stroke-width: 0px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 32px -8px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 64px -16px rgba(0, 0, 0, 0.6);
+}
+
+:root[data-theme="light"] {
+  /* OPTION B: Light Warm Alabaster Theme Colors */
+  --bg-base: #f8f9fa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --bg-console: #111827;
+
+  /* Typography Colors */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-console: #f3f4f6;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-ui: #526077;
+  --border-focus: #0369a1;
+
+  /* Brand & Telemetry Accents */
+  --accent-primary: #0369a1;
+  --accent-secondary: #4338ca;
+  --accent-glow: rgba(3, 105, 161, 0.12);
+
+  /* Severity Classification Colors (Triad: Color + Icon + Label) */
+  --sev-low: #047857;
+  --sev-medium: #b45309;
+  --sev-high: #c2410c;
+  --sev-critical: #b91c1c;
+
+  /* Severity Surface Backgrounds */
+  --sev-low-bg: rgba(4, 120, 87, 0.1);
+  --sev-medium-bg: rgba(180, 83, 9, 0.1);
+  --sev-high-bg: rgba(194, 65, 12, 0.1);
+  --sev-critical-bg: rgba(185, 28, 28, 0.12);
+
+  /* 6 Color-Blind-Safe Chart Colors: Okabe & Ito (2008) / Wong (2011) Canonical with 1.5px Outline */
+  --chart-series-1: #e69f00; /* Orange */
+  --chart-series-2: #56b4e9; /* Sky Blue */
+  --chart-series-3: #009e73; /* Bluish Green */
+  --chart-series-4: #f0e442; /* Yellow */
+  --chart-series-5: #0072b2; /* Blue */
+  --chart-series-6: #d55e00; /* Vermilion */
+  --chart-mark-stroke: #1e2430; /* 1.5px high-contrast outline on light surfaces (Wong/Okabe-Ito guideline) */
+  --chart-mark-stroke-width: 1.5px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 16px 36px -12px rgba(15, 23, 42, 0.12);
+  --shadow-lg: 0 28px 72px -20px rgba(15, 23, 42, 0.18);
+}

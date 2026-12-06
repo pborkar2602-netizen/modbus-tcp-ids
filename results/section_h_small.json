@@ -1,0 +1,106 @@
+{
+  "provenance": {
+    "rel_path": "captures1_v2/tcpSYNFloodDDoS/eth2dump-tcpSYNFloodDDoS30m-6h_1.pcap",
+    "abs_path": "E:\\MODBUS\\modbus-ids\\data\\raw\\frazao\\captures1_v2\\tcpSYNFloodDDoS\\eth2dump-tcpSYNFloodDDoS30m-6h_1.pcap",
+    "size_bytes": 195001606,
+    "sha256_16": "78d2370d9c1dd69c"
+  },
+  "fast_v1_fc6_total": 109,
+  "fast_v1_fc6_responses": 106,
+  "assembler_fc6_total": 7171,
+  "assembler_fc6_responses": 106,
+  "fast_v1_breakdown": [
+    {
+      "direction": "response",
+      "src_ip": "172.27.224.250",
+      "is_retransmission": false,
+      "length_inconsistent": false,
+      "count": 106
+    },
+    {
+      "direction": "request",
+      "src_ip": "172.27.224.251",
+      "is_retransmission": true,
+      "length_inconsistent": false,
+      "count": 3
+    }
+  ],
+  "assembler_breakdown": [
+    {
+      "direction": "response",
+      "src_ip": "172.27.224.250",
+      "is_retransmission": false,
+      "length_inconsistent": false,
+      "count": 106
+    },
+    {
+      "direction": "request",
+      "src_ip": "172.27.224.251",
+      "is_retransmission": false,
+      "length_inconsistent": false,
+      "count": 7062
+    },
+    {
+      "direction": "request",
+      "src_ip": "172.27.224.251",
+      "is_retransmission": true,
+      "length_inconsistent": false,
+      "count": 3
+    }
+  ],
+  "v1_retx_request_examples": [
+    {
+      "frame_number": 99928,
+      "ts": 1527629932.778072,
+      "src": "172.27.224.251:52280",
+      "dst": "172.27.224.250:502",
+      "tid": 1,
+      "fc": 6,
+      "segments": 1
+    },
+    {
+      "frame_number": 322653,
+      "ts": 1527630366.815027,
+      "src": "172.27.224.251:52359",
+      "dst": "172.27.224.250:502",
+      "tid": 1,
+      "fc": 6,
+      "segments": 1
+    },
+    {
+      "frame_number": 329586,
+      "ts": 1527630507.296437,
+      "src": "172.27.224.251:52381",
+      "dst": "172.27.224.250:502",
+      "tid": 1,
+      "fc": 6,
+      "segments": 1
+    }
+  ],
+  "fc6_response_examples": [
+    {
+      "frame_number": 54,
+      "ts": 1527629687.62595,
+      "src": "172.27.224.250:502",
+      "dst": "172.27.224.251:52196",
+      "tid": 1,
+      "fc": 6
+    },
+    {
+      "frame_number": 1821,
+      "ts": 1527629690.537244,
+      "src": "172.27.224.250:502",
+      "dst": "172.27.224.251:52197",
+      "tid": 1,
+      "fc": 6
+    },
+    {
+      "frame_number": 1934,
+      "ts": 1527629693.436021,
+      "src": "172.27.224.250:502",
+      "dst": "172.27.224.251:52198",
+      "tid": 1,
+      "fc": 6
+    }
+  ]
+}

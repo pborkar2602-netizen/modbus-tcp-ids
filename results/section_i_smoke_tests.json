@@ -1,0 +1,975 @@
+{
+  "rules_taxonomy": [
+    {
+      "id": "R1",
+      "name": "Unwhitelisted Master",
+      "attack_type": "device_spoofing"
+    },
+    {
+      "id": "R2",
+      "name": "Unauthorized Write Command",
+      "attack_type": "unauthorized_write_burst"
+    },
+    {
+      "id": "R3",
+      "name": "Function Code Misuse",
+      "attack_type": "function_code_misuse"
+    },
+    {
+      "id": "R4",
+      "name": "Register Address Probing",
+      "attack_type": "register_probing"
+    },
+    {
+      "id": "R5",
+      "name": "Write Burst",
+      "attack_type": "unauthorized_write_burst"
+    },
+    {
+      "id": "R6",
+      "name": "Reconnaissance / Scan",
+      "attack_type": "reconnaissance"
+    },
+    {
+      "id": "R7",
+      "name": "Modbus Query Flood",
+      "attack_type": "dos_flooding"
+    },
+    {
+      "id": "R8",
+      "name": "Protected Register Access",
+      "attack_type": "unauthorized_write_burst"
+    },
+    {
+      "id": "R9",
+      "name": "Length Manipulation",
+      "attack_type": "length_manipulation"
+    }
+  ],
+  "docs_rules_provenance": {
+    "rel_path": "docs/RULES.md",
+    "abs_path": "E:\\MODBUS\\modbus-ids\\docs\\RULES.md",
+    "size_bytes": 9605,
+    "sha256_16": "7aec23063e0f3525"
+  },
+  "frozen_configs": {
+    "frazao_v1": {
+      "rel_path": "config/rule_config_v1_frazao.json",
+      "abs_path": "E:\\MODBUS\\modbus-ids\\config\\rule_config_v1_frazao.json",
+      "size_bytes": 677,
+      "sha256_16": "95efba759439335d"
+    },
+    "cic_v1": {
+      "rel_path": "config/rule_config_v1_cic.json",
+      "abs_path": "E:\\MODBUS\\modbus-ids\\config\\rule_config_v1_cic.json",
+      "size_bytes": 750,
+      "sha256_16": "0c5d32ffcfdb9df2"
+    }
+  },
+  "synthetic_results": [
+    {
+      "config_key": "bare_default",
+      "config_label": "RuleEngineConfig() defaults",
+      "file": "normal.pcap",
+      "adus": 600,
+      "total_alerts": 0,
+      "alerts_by_rule": {}
+    },
+    {
+      "config_key": "bare_default",
+      "config_label": "RuleEngineConfig() defaults",
+      "file": "attack_write_burst.pcap",
+      "adus": 628,
+      "total_alerts": 5,
+      "alerts_by_rule": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 1,
+        "R5": 1
+      }
+    },
+    {
+      "config_key": "bare_default",
+      "config_label": "RuleEngineConfig() defaults",
+      "file": "attack_scan.pcap",
+      "adus": 696,
+      "total_alerts": 14,
+      "alerts_by_rule": {
+        "R1": 5,
+        "R4": 5,
+        "R6": 4
+      }
+    },
+    {
+      "config_key": "bare_default",
+      "config_label": "RuleEngineConfig() defaults",
+      "file": "attack_query_flood.pcap",
+      "adus": 2100,
+      "total_alerts": 6,
+      "alerts_by_rule": {
+        "R1": 3,
+        "R7": 3
+      }
+    },
+    {
+      "config_key": "frozen_v1_frazao",
+      "config_label": "config/rule_config_v1_frazao.json",
+      "file": "normal.pcap",
+      "adus": 600,
+      "total_alerts": 0,
+      "alerts_by_rule": {}
+    },
+    {
+      "config_key": "frozen_v1_frazao",
+      "config_label": "config/rule_config_v1_frazao.json",
+      "file": "attack_write_burst.pcap",
+      "adus": 628,
+      "total_alerts": 5,
+      "alerts_by_rule": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 1,
+        "R5": 1
+      }
+    },
+    {
+      "config_key": "frozen_v1_frazao",
+      "config_label": "config/rule_config_v1_frazao.json",
+      "file": "attack_scan.pcap",
+      "adus": 696,
+      "total_alerts": 14,
+      "alerts_by_rule": {
+        "R1": 5,
+        "R4": 5,
+        "R6": 4
+      }
+    },
+    {
+      "config_key": "frozen_v1_frazao",
+      "config_label": "config/rule_config_v1_frazao.json",
+      "file": "attack_query_flood.pcap",
+      "adus": 2100,
+      "total_alerts": 6,
+      "alerts_by_rule": {
+        "R1": 3,
+        "R7": 3
+      }
+    },
+    {
+      "config_key": "frozen_v1_cic",
+      "config_label": "config/rule_config_v1_cic.json",
+      "file": "normal.pcap",
+      "adus": 600,
+      "total_alerts": 0,
+      "alerts_by_rule": {}
+    },
+    {
+      "config_key": "frozen_v1_cic",
+      "config_label": "config/rule_config_v1_cic.json",
+      "file": "attack_write_burst.pcap",
+      "adus": 628,
+      "total_alerts": 5,
+      "alerts_by_rule": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 1,
+        "R5": 1
+      }
+    },
+    {
+      "config_key": "frozen_v1_cic",
+      "config_label": "config/rule_config_v1_cic.json",
+      "file": "attack_scan.pcap",
+      "adus": 696,
+      "total_alerts": 10,
+      "alerts_by_rule": {
+        "R1": 5,
+        "R4": 5
+      }
+    },
+    {
+      "config_key": "frozen_v1_cic",
+      "config_label": "config/rule_config_v1_cic.json",
+      "file": "attack_query_flood.pcap",
+      "adus": 2100,
+      "total_alerts": 3,
+      "alerts_by_rule": {
+        "R1": 3
+      }
+    }
+  ],
+  "lemay_profile_allowed_fcs": {
+    "192.168.1.101:uid1": [
+      1,
+      2,
+      3
+    ],
+    "192.168.1.102:uid1": [
+      1,
+      2,
+      3
+    ],
+    "192.168.1.103:uid1": [
+      1,
+      2,
+      3
+    ],
+    "192.168.1.104:uid1": [
+      1,
+      2,
+      3
+    ],
+    "192.168.1.105:uid1": [
+      1,
+      2,
+      3
+    ],
+    "192.168.1.106:uid1": [
+      1,
+      2,
+      3
+    ]
+  },
+  "lemay_fake_command_audit": {
+    "target_attack_frame": 4785,
+    "frame_4785_rules_fired": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "frame_4785_attack_types": [
+      "device_spoofing",
+      "unauthorized_write_burst",
+      "function_code_misuse"
+    ],
+    "benign_fc5_r3_false_alerts_count": 8,
+    "benign_fc5_r3_frames": [
+      330,
+      991,
+      1487,
+      3316,
+      5448,
+      6918,
+      8560,
+      9703
+    ],
+    "benign_fc5_explanation": "Polling-only baseline profiles contain FC [1, 2, 3] only; benign FC 5 coils in send_a_fake_command trigger R3 because the profile lacks legitimate FC 5 operations.",
+    "rule_alerts_total": 11,
+    "rule_alerts_by_id": {
+      "R1": 1,
+      "R2": 1,
+      "R3": 9
+    },
+    "fsm_alerts_total": 7,
+    "fsm_alerts_by_type": {
+      "illegal_transition": 5,
+      "replay_candidate": 2
+    }
+  },
+  "lemay_results": [
+    {
+      "pcap_rel_path": "data/raw/lemay_fernandez/Modbus_polling_only_6RTU(2).pcap",
+      "csv_rel_path": "data/raw/lemay_fernandez/Modbus_polling_only_6RTU_labeled.csv",
+      "provenance": {
+        "rel_path": "data/raw/lemay_fernandez/Modbus_polling_only_6RTU(2).pcap",
+        "abs_path": "E:\\MODBUS\\modbus-ids\\data\\raw\\lemay_fernandez\\Modbus_polling_only_6RTU(2).pcap",
+        "size_bytes": 4374471,
+        "sha256_16": "edd76df2510156f7"
+      },
+      "csv_total_rows": 58325,
+      "csv_label_1_count": 0,
+      "csv_label_1_span": [],
+      "adus": 12852,
+      "rule_alerts_total": 0,
+      "rule_alerts_by_id": {},
+      "fsm_alerts_total": 0,
+      "fsm_alerts_by_type": {},
+      "alerts_with_nearby_csv": []
+    },
+    {
+      "pcap_rel_path": "data/raw/lemay_fernandez/send_a_fake_command_modbus_6RTU_with_operate.pcap",
+      "csv_rel_path": "data/raw/lemay_fernandez/send_a_fake_command_modbus_6RTU_with_operate_labeled.csv",
+      "provenance": {
+        "rel_path": "data/raw/lemay_fernandez/send_a_fake_command_modbus_6RTU_with_operate.pcap",
+        "abs_path": "E:\\MODBUS\\modbus-ids\\data\\raw\\lemay_fernandez\\send_a_fake_command_modbus_6RTU_with_operate.pcap",
+        "size_bytes": 836520,
+        "sha256_16": "d7be8181537d9674"
+      },
+      "csv_total_rows": 11166,
+      "csv_label_1_count": 10,
+      "csv_label_1_span": [
+        4782,
+        4791
+      ],
+      "adus": 2466,
+      "rule_alerts_total": 11,
+      "rule_alerts_by_id": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 9
+      },
+      "fsm_alerts_total": 7,
+      "fsm_alerts_by_type": {
+        "illegal_transition": 5,
+        "replay_candidate": 2
+      },
+      "alerts_with_nearby_csv": [
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 330,
+          "ts": 1424799331.821842,
+          "src": "192.168.1.100:3242",
+          "dst": "192.168.1.101:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 328,
+              "label": 0
+            },
+            {
+              "frame": 329,
+              "label": 0
+            },
+            {
+              "frame": 330,
+              "label": 0
+            },
+            {
+              "frame": 331,
+              "label": 0
+            },
+            {
+              "frame": 332,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 991,
+          "ts": 1424799378.978199,
+          "src": "192.168.1.100:3315",
+          "dst": "192.168.1.102:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 989,
+              "label": 0
+            },
+            {
+              "frame": 990,
+              "label": 0
+            },
+            {
+              "frame": 991,
+              "label": 0
+            },
+            {
+              "frame": 992,
+              "label": 0
+            },
+            {
+              "frame": 993,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 1487,
+          "ts": 1424799407.086167,
+          "src": "192.168.1.100:3370",
+          "dst": "192.168.1.103:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 1485,
+              "label": 0
+            },
+            {
+              "frame": 1486,
+              "label": 0
+            },
+            {
+              "frame": 1487,
+              "label": 0
+            },
+            {
+              "frame": 1488,
+              "label": 0
+            },
+            {
+              "frame": 1489,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 3316,
+          "ts": 1424799518.20137,
+          "src": "192.168.1.100:3569",
+          "dst": "192.168.1.102:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 3314,
+              "label": 0
+            },
+            {
+              "frame": 3315,
+              "label": 0
+            },
+            {
+              "frame": 3316,
+              "label": 0
+            },
+            {
+              "frame": 3317,
+              "label": 0
+            },
+            {
+              "frame": 3318,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R1",
+          "attack_type": "device_spoofing",
+          "frame_number": 4785,
+          "ts": 1424799610.16987,
+          "src": "192.168.1.101:1636",
+          "dst": "192.168.1.102:502",
+          "fc": 5,
+          "exact_csv_label": 1,
+          "nearby_csv_rows": [
+            {
+              "frame": 4783,
+              "label": 1
+            },
+            {
+              "frame": 4784,
+              "label": 1
+            },
+            {
+              "frame": 4785,
+              "label": 1
+            },
+            {
+              "frame": 4786,
+              "label": 1
+            },
+            {
+              "frame": 4787,
+              "label": 1
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R2",
+          "attack_type": "unauthorized_write_burst",
+          "frame_number": 4785,
+          "ts": 1424799610.16987,
+          "src": "192.168.1.101:1636",
+          "dst": "192.168.1.102:502",
+          "fc": 5,
+          "exact_csv_label": 1,
+          "nearby_csv_rows": [
+            {
+              "frame": 4783,
+              "label": 1
+            },
+            {
+              "frame": 4784,
+              "label": 1
+            },
+            {
+              "frame": 4785,
+              "label": 1
+            },
+            {
+              "frame": 4786,
+              "label": 1
+            },
+            {
+              "frame": 4787,
+              "label": 1
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 4785,
+          "ts": 1424799610.16987,
+          "src": "192.168.1.101:1636",
+          "dst": "192.168.1.102:502",
+          "fc": 5,
+          "exact_csv_label": 1,
+          "nearby_csv_rows": [
+            {
+              "frame": 4783,
+              "label": 1
+            },
+            {
+              "frame": 4784,
+              "label": 1
+            },
+            {
+              "frame": 4785,
+              "label": 1
+            },
+            {
+              "frame": 4786,
+              "label": 1
+            },
+            {
+              "frame": 4787,
+              "label": 1
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 5448,
+          "ts": 1424799646.328102,
+          "src": "192.168.1.100:3804",
+          "dst": "192.168.1.101:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 5446,
+              "label": 0
+            },
+            {
+              "frame": 5447,
+              "label": 0
+            },
+            {
+              "frame": 5448,
+              "label": 0
+            },
+            {
+              "frame": 5449,
+              "label": 0
+            },
+            {
+              "frame": 5450,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 6918,
+          "ts": 1424799736.412469,
+          "src": "192.168.1.100:3967",
+          "dst": "192.168.1.102:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 6916,
+              "label": 0
+            },
+            {
+              "frame": 6917,
+              "label": 0
+            },
+            {
+              "frame": 6918,
+              "label": 0
+            },
+            {
+              "frame": 6919,
+              "label": 0
+            },
+            {
+              "frame": 6920,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 8560,
+          "ts": 1424799835.520287,
+          "src": "192.168.1.100:4148",
+          "dst": "192.168.1.101:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 8558,
+              "label": 0
+            },
+            {
+              "frame": 8559,
+              "label": 0
+            },
+            {
+              "frame": 8560,
+              "label": 0
+            },
+            {
+              "frame": 8561,
+              "label": 0
+            },
+            {
+              "frame": 8562,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 9703,
+          "ts": 1424799906.641899,
+          "src": "192.168.1.100:4276",
+          "dst": "192.168.1.101:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 9701,
+              "label": 0
+            },
+            {
+              "frame": 9702,
+              "label": 0
+            },
+            {
+              "frame": 9703,
+              "label": 0
+            },
+            {
+              "frame": 9704,
+              "label": 0
+            },
+            {
+              "frame": 9705,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "fsm",
+          "rule_or_type": "replay_candidate",
+          "attack_type": "replay_attack",
+          "frame_number": 3316,
+          "ts": 1424799518.20137,
+          "src": "192.168.1.100:3569",
+          "dst": "192.168.1.102:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 3314,
+              "label": 0
+            },
+            {
+              "frame": 3315,
+              "label": 0
+            },
+            {
+              "frame": 3316,
+              "label": 0
+            },
+            {
+              "frame": 3317,
+              "label": 0
+            },
+            {
+              "frame": 3318,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "fsm",
+          "rule_or_type": "illegal_transition",
+          "attack_type": "unclassified_anomaly",
+          "frame_number": 5448,
+          "ts": 1424799646.328102,
+          "src": "192.168.1.100:3804",
+          "dst": "192.168.1.101:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 5446,
+              "label": 0
+            },
+            {
+              "frame": 5447,
+              "label": 0
+            },
+            {
+              "frame": 5448,
+              "label": 0
+            },
+            {
+              "frame": 5449,
+              "label": 0
+            },
+            {
+              "frame": 5450,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "fsm",
+          "rule_or_type": "illegal_transition",
+          "attack_type": "unclassified_anomaly",
+          "frame_number": 6918,
+          "ts": 1424799736.412469,
+          "src": "192.168.1.100:3967",
+          "dst": "192.168.1.102:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 6916,
+              "label": 0
+            },
+            {
+              "frame": 6917,
+              "label": 0
+            },
+            {
+              "frame": 6918,
+              "label": 0
+            },
+            {
+              "frame": 6919,
+              "label": 0
+            },
+            {
+              "frame": 6920,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "fsm",
+          "rule_or_type": "illegal_transition",
+          "attack_type": "unclassified_anomaly",
+          "frame_number": 8560,
+          "ts": 1424799835.520287,
+          "src": "192.168.1.100:4148",
+          "dst": "192.168.1.101:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 8558,
+              "label": 0
+            },
+            {
+              "frame": 8559,
+              "label": 0
+            },
+            {
+              "frame": 8560,
+              "label": 0
+            },
+            {
+              "frame": 8561,
+              "label": 0
+            },
+            {
+              "frame": 8562,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "fsm",
+          "rule_or_type": "illegal_transition",
+          "attack_type": "unclassified_anomaly",
+          "frame_number": 8578,
+          "ts": 1424799840.660459,
+          "src": "192.168.1.100:4151",
+          "dst": "192.168.1.101:502",
+          "fc": 3,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 8576,
+              "label": 0
+            },
+            {
+              "frame": 8577,
+              "label": 0
+            },
+            {
+              "frame": 8578,
+              "label": 0
+            },
+            {
+              "frame": 8579,
+              "label": 0
+            },
+            {
+              "frame": 8580,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "fsm",
+          "rule_or_type": "illegal_transition",
+          "attack_type": "unclassified_anomaly",
+          "frame_number": 9703,
+          "ts": 1424799906.641899,
+          "src": "192.168.1.100:4276",
+          "dst": "192.168.1.101:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 9701,
+              "label": 0
+            },
+            {
+              "frame": 9702,
+              "label": 0
+            },
+            {
+              "frame": 9703,
+              "label": 0
+            },
+            {
+              "frame": 9704,
+              "label": 0
+            },
+            {
+              "frame": 9705,
+              "label": 0
+            }
+          ]
+        },
+        {
+          "engine": "fsm",
+          "rule_or_type": "replay_candidate",
+          "attack_type": "replay_attack",
+          "frame_number": 9703,
+          "ts": 1424799906.641899,
+          "src": "192.168.1.100:4276",
+          "dst": "192.168.1.101:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 9701,
+              "label": 0
+            },
+            {
+              "frame": 9702,
+              "label": 0
+            },
+            {
+              "frame": 9703,
+              "label": 0
+            },
+            {
+              "frame": 9704,
+              "label": 0
+            },
+            {
+              "frame": 9705,
+              "label": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pcap_rel_path": "data/raw/lemay_fernandez/CnC_uploading_exe_modbus_6RTU_with_operate.pcap",
+      "csv_rel_path": "data/raw/lemay_fernandez/CnC_uploading_exe_modbus_6RTU_with_operate_labeled.csv",
+      "provenance": {
+        "rel_path": "data/raw/lemay_fernandez/CnC_uploading_exe_modbus_6RTU_with_operate.pcap",
+        "abs_path": "E:\\MODBUS\\modbus-ids\\data\\raw\\lemay_fernandez\\CnC_uploading_exe_modbus_6RTU_with_operate.pcap",
+        "size_bytes": 183387,
+        "sha256_16": "3b885066a8937e4b"
+      },
+      "csv_total_rows": 1426,
+      "csv_label_1_count": 121,
+      "csv_label_1_span": [
+        811,
+        1264
+      ],
+      "adus": 290,
+      "rule_alerts_total": 1,
+      "rule_alerts_by_id": {
+        "R3": 1
+      },
+      "fsm_alerts_total": 0,
+      "fsm_alerts_by_type": {},
+      "alerts_with_nearby_csv": [
+        {
+          "engine": "rule",
+          "rule_or_type": "R3",
+          "attack_type": "function_code_misuse",
+          "frame_number": 1166,
+          "ts": 1424798363.364678,
+          "src": "192.168.1.100:1482",
+          "dst": "192.168.1.103:502",
+          "fc": 5,
+          "exact_csv_label": 0,
+          "nearby_csv_rows": [
+            {
+              "frame": 1164,
+              "label": 0
+            },
+            {
+              "frame": 1165,
+              "label": 0
+            },
+            {
+              "frame": 1166,
+              "label": 0
+            },
+            {
+              "frame": 1167,
+              "label": 0
+            },
+            {
+              "frame": 1168,
+              "label": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

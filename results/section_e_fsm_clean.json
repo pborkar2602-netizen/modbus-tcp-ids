@@ -1,0 +1,2212 @@
+{
+  "files": [
+    {
+      "dataset": "Frazao",
+      "rel_path": "captures1_v2/clean/eth2dump-clean-0,5h_1.pcap",
+      "provenance": {
+        "rel_path": "captures1_v2/clean/eth2dump-clean-0,5h_1.pcap",
+        "abs_path": "E:\\MODBUS\\modbus-ids\\data\\raw\\frazao\\captures1_v2\\clean\\eth2dump-clean-0,5h_1.pcap",
+        "size_bytes": 2919824,
+        "sha256_16": "f20331297aa929d9"
+      },
+      "hours": 0.4999,
+      "wire_packets": 35430,
+      "port502_packets": 32790,
+      "census_assembler_adus": 12744,
+      "assembler_adus": 12744,
+      "requests": 6372,
+      "responses": 6372,
+      "stages": {
+        "orphan_response": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "duplicate_tid": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "fc_mismatch": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "response_timeout": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "illegal_transition": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "replay_candidate": {
+          "raw": 6370,
+          "after_cooldown": 656,
+          "after_rule_i": 656,
+          "after_rule_ii": 656,
+          "after_stall_aware": 656,
+          "after_replay_redesign": 0
+        }
+      },
+      "direct_stage_totals": {
+        "raw": 6370,
+        "after_cooldown": 656,
+        "after_rule_i": 656,
+        "after_rule_ii": 656,
+        "after_stall_aware": 656,
+        "after_replay_redesign": 0
+      },
+      "remaining_total": 0,
+      "fa_per_hour_remaining": {
+        "orphan_response": 0.0,
+        "duplicate_tid": 0.0,
+        "fc_mismatch": 0.0,
+        "response_timeout": 0.0,
+        "illegal_transition": 0.0,
+        "replay_candidate": 0.0
+      },
+      "fa_per_hour_total_remaining": 0.0,
+      "warmup_removal_cd_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      },
+      "warmup_removal_rem_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      }
+    },
+    {
+      "dataset": "Frazao",
+      "rel_path": "captures1_v2/clean/eth2dump-clean-1h_1.pcap",
+      "provenance": {
+        "rel_path": "captures1_v2/clean/eth2dump-clean-1h_1.pcap",
+        "abs_path": "E:\\MODBUS\\modbus-ids\\data\\raw\\frazao\\captures1_v2\\clean\\eth2dump-clean-1h_1.pcap",
+        "size_bytes": 6022851,
+        "sha256_16": "c821daedcd276ea0"
+      },
+      "hours": 0.9999,
+      "wire_packets": 72150,
+      "port502_packets": 65601,
+      "census_assembler_adus": 25504,
+      "assembler_adus": 25504,
+      "requests": 12752,
+      "responses": 12752,
+      "stages": {
+        "orphan_response": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "duplicate_tid": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "fc_mismatch": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "response_timeout": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "illegal_transition": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "replay_candidate": {
+          "raw": 12750,
+          "after_cooldown": 1303,
+          "after_rule_i": 1303,
+          "after_rule_ii": 1303,
+          "after_stall_aware": 1303,
+          "after_replay_redesign": 0
+        }
+      },
+      "direct_stage_totals": {
+        "raw": 12750,
+        "after_cooldown": 1303,
+        "after_rule_i": 1303,
+        "after_rule_ii": 1303,
+        "after_stall_aware": 1303,
+        "after_replay_redesign": 0
+      },
+      "remaining_total": 0,
+      "fa_per_hour_remaining": {
+        "orphan_response": 0.0,
+        "duplicate_tid": 0.0,
+        "fc_mismatch": 0.0,
+        "response_timeout": 0.0,
+        "illegal_transition": 0.0,
+        "replay_candidate": 0.0
+      },
+      "fa_per_hour_total_remaining": 0.0,
+      "warmup_removal_cd_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      },
+      "warmup_removal_rem_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      }
+    },
+    {
+      "dataset": "CIC NW",
+      "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-16.pcap",
+      "provenance": {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-16.pcap",
+        "size_bytes": 100000077,
+        "sha256_16": "693c65385ced8369"
+      },
+      "hours": 10.2161,
+      "wire_packets": 1162229,
+      "port502_packets": 1144678,
+      "census_assembler_adus": 214785,
+      "assembler_adus": 214785,
+      "requests": 107385,
+      "responses": 107400,
+      "stages": {
+        "orphan_response": {
+          "raw": 30,
+          "after_cooldown": 13,
+          "after_rule_i": 3,
+          "after_rule_ii": 3,
+          "after_stall_aware": 3,
+          "after_replay_redesign": 3
+        },
+        "duplicate_tid": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "fc_mismatch": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "response_timeout": {
+          "raw": 15,
+          "after_cooldown": 12,
+          "after_rule_i": 12,
+          "after_rule_ii": 12,
+          "after_stall_aware": 13,
+          "after_replay_redesign": 13
+        },
+        "illegal_transition": {
+          "raw": 2,
+          "after_cooldown": 2,
+          "after_rule_i": 2,
+          "after_rule_ii": 2,
+          "after_stall_aware": 2,
+          "after_replay_redesign": 2
+        },
+        "replay_candidate": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        }
+      },
+      "direct_stage_totals": {
+        "raw": 47,
+        "after_cooldown": 27,
+        "after_rule_i": 17,
+        "after_rule_ii": 17,
+        "after_stall_aware": 18,
+        "after_replay_redesign": 18
+      },
+      "remaining_total": 18,
+      "fa_per_hour_remaining": {
+        "orphan_response": 0.2937,
+        "duplicate_tid": 0.0,
+        "fc_mismatch": 0.0,
+        "response_timeout": 1.2725,
+        "illegal_transition": 0.1958,
+        "replay_candidate": 0.0
+      },
+      "fa_per_hour_total_remaining": 1.7619,
+      "warmup_removal_cd_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      },
+      "warmup_removal_rem_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      }
+    },
+    {
+      "dataset": "CIC NW",
+      "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-17.pcap",
+      "provenance": {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-17.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-17.pcap",
+        "size_bytes": 100000017,
+        "sha256_16": "6eafc7358c6bb9a3"
+      },
+      "hours": 10.1833,
+      "wire_packets": 1161830,
+      "port502_packets": 1143925,
+      "census_assembler_adus": 214589,
+      "assembler_adus": 214589,
+      "requests": 107294,
+      "responses": 107295,
+      "stages": {
+        "orphan_response": {
+          "raw": 28,
+          "after_cooldown": 16,
+          "after_rule_i": 10,
+          "after_rule_ii": 10,
+          "after_stall_aware": 9,
+          "after_replay_redesign": 9
+        },
+        "duplicate_tid": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "fc_mismatch": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "response_timeout": {
+          "raw": 26,
+          "after_cooldown": 25,
+          "after_rule_i": 25,
+          "after_rule_ii": 25,
+          "after_stall_aware": 24,
+          "after_replay_redesign": 24
+        },
+        "illegal_transition": {
+          "raw": 2,
+          "after_cooldown": 2,
+          "after_rule_i": 2,
+          "after_rule_ii": 2,
+          "after_stall_aware": 1,
+          "after_replay_redesign": 1
+        },
+        "replay_candidate": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        }
+      },
+      "direct_stage_totals": {
+        "raw": 56,
+        "after_cooldown": 43,
+        "after_rule_i": 37,
+        "after_rule_ii": 37,
+        "after_stall_aware": 34,
+        "after_replay_redesign": 34
+      },
+      "remaining_total": 34,
+      "fa_per_hour_remaining": {
+        "orphan_response": 0.8838,
+        "duplicate_tid": 0.0,
+        "fc_mismatch": 0.0,
+        "response_timeout": 2.3568,
+        "illegal_transition": 0.0982,
+        "replay_candidate": 0.0
+      },
+      "fa_per_hour_total_remaining": 3.3388,
+      "warmup_removal_cd_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      },
+      "warmup_removal_rem_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      }
+    },
+    {
+      "dataset": "CIC SCADA",
+      "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+      "provenance": {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "size_bytes": 100000071,
+        "sha256_16": "5968d38c5cc52c7e"
+      },
+      "hours": 10.4909,
+      "wire_packets": 1176591,
+      "port502_packets": 1176499,
+      "census_assembler_adus": 220644,
+      "assembler_adus": 220644,
+      "requests": 110317,
+      "responses": 110327,
+      "stages": {
+        "orphan_response": {
+          "raw": 34,
+          "after_cooldown": 17,
+          "after_rule_i": 10,
+          "after_rule_ii": 10,
+          "after_stall_aware": 10,
+          "after_replay_redesign": 10
+        },
+        "duplicate_tid": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "fc_mismatch": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "response_timeout": {
+          "raw": 24,
+          "after_cooldown": 21,
+          "after_rule_i": 21,
+          "after_rule_ii": 21,
+          "after_stall_aware": 21,
+          "after_replay_redesign": 21
+        },
+        "illegal_transition": {
+          "raw": 3,
+          "after_cooldown": 3,
+          "after_rule_i": 3,
+          "after_rule_ii": 3,
+          "after_stall_aware": 3,
+          "after_replay_redesign": 3
+        },
+        "replay_candidate": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        }
+      },
+      "direct_stage_totals": {
+        "raw": 61,
+        "after_cooldown": 41,
+        "after_rule_i": 34,
+        "after_rule_ii": 34,
+        "after_stall_aware": 34,
+        "after_replay_redesign": 34
+      },
+      "remaining_total": 34,
+      "fa_per_hour_remaining": {
+        "orphan_response": 0.9532,
+        "duplicate_tid": 0.0,
+        "fc_mismatch": 0.0,
+        "response_timeout": 2.0017,
+        "illegal_transition": 0.286,
+        "replay_candidate": 0.0
+      },
+      "fa_per_hour_total_remaining": 3.2409,
+      "warmup_removal_cd_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      },
+      "warmup_removal_rem_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      }
+    },
+    {
+      "dataset": "CIC SCADA",
+      "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-16.pcap",
+      "provenance": {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-16.pcap",
+        "size_bytes": 100000085,
+        "sha256_16": "eb72855d4244ae04"
+      },
+      "hours": 10.4563,
+      "wire_packets": 1176552,
+      "port502_packets": 1176461,
+      "census_assembler_adus": 220719,
+      "assembler_adus": 220719,
+      "requests": 110353,
+      "responses": 110366,
+      "stages": {
+        "orphan_response": {
+          "raw": 24,
+          "after_cooldown": 11,
+          "after_rule_i": 8,
+          "after_rule_ii": 8,
+          "after_stall_aware": 7,
+          "after_replay_redesign": 7
+        },
+        "duplicate_tid": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "fc_mismatch": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        },
+        "response_timeout": {
+          "raw": 9,
+          "after_cooldown": 7,
+          "after_rule_i": 7,
+          "after_rule_ii": 7,
+          "after_stall_aware": 5,
+          "after_replay_redesign": 5
+        },
+        "illegal_transition": {
+          "raw": 1,
+          "after_cooldown": 1,
+          "after_rule_i": 1,
+          "after_rule_ii": 1,
+          "after_stall_aware": 1,
+          "after_replay_redesign": 1
+        },
+        "replay_candidate": {
+          "raw": 0,
+          "after_cooldown": 0,
+          "after_rule_i": 0,
+          "after_rule_ii": 0,
+          "after_stall_aware": 0,
+          "after_replay_redesign": 0
+        }
+      },
+      "direct_stage_totals": {
+        "raw": 34,
+        "after_cooldown": 19,
+        "after_rule_i": 16,
+        "after_rule_ii": 16,
+        "after_stall_aware": 13,
+        "after_replay_redesign": 13
+      },
+      "remaining_total": 13,
+      "fa_per_hour_remaining": {
+        "orphan_response": 0.6695,
+        "duplicate_tid": 0.0,
+        "fc_mismatch": 0.0,
+        "response_timeout": 0.4782,
+        "illegal_transition": 0.0956,
+        "replay_candidate": 0.0
+      },
+      "fa_per_hour_total_remaining": 1.2433,
+      "warmup_removal_cd_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      },
+      "warmup_removal_rem_first60s": {
+        "orphan_response": 0,
+        "duplicate_tid": 0,
+        "fc_mismatch": 0,
+        "response_timeout": 0,
+        "illegal_transition": 0,
+        "replay_candidate": 0
+      }
+    }
+  ],
+  "totals": {
+    "naive_hours_sum": 42.8464,
+    "independent_test_hours": 28.4233,
+    "strictly_oos_independent_test_hours": 27.4234,
+    "frazao_independent_test_hours": 1.4998,
+    "frazao_strictly_oos_independent_hours": 0.4999,
+    "cic_independent_test_hours": 26.9235,
+    "wire_packets": 4784782,
+    "port502_packets": 4739954,
+    "assembler_adus": 908985,
+    "requests": 454473,
+    "responses": 454512,
+    "stages": {
+      "orphan_response": {
+        "raw": 116,
+        "after_cooldown": 57,
+        "after_rule_i": 31,
+        "after_rule_ii": 31,
+        "after_stall_aware": 29,
+        "after_replay_redesign": 29
+      },
+      "duplicate_tid": {
+        "raw": 0,
+        "after_cooldown": 0,
+        "after_rule_i": 0,
+        "after_rule_ii": 0,
+        "after_stall_aware": 0,
+        "after_replay_redesign": 0
+      },
+      "fc_mismatch": {
+        "raw": 0,
+        "after_cooldown": 0,
+        "after_rule_i": 0,
+        "after_rule_ii": 0,
+        "after_stall_aware": 0,
+        "after_replay_redesign": 0
+      },
+      "response_timeout": {
+        "raw": 74,
+        "after_cooldown": 65,
+        "after_rule_i": 65,
+        "after_rule_ii": 65,
+        "after_stall_aware": 63,
+        "after_replay_redesign": 63
+      },
+      "illegal_transition": {
+        "raw": 8,
+        "after_cooldown": 8,
+        "after_rule_i": 8,
+        "after_rule_ii": 8,
+        "after_stall_aware": 7,
+        "after_replay_redesign": 7
+      },
+      "replay_candidate": {
+        "raw": 19120,
+        "after_cooldown": 1959,
+        "after_rule_i": 1959,
+        "after_rule_ii": 1959,
+        "after_stall_aware": 1959,
+        "after_replay_redesign": 0
+      }
+    },
+    "stage_sums": {
+      "raw": 19318,
+      "after_cooldown": 2089,
+      "after_rule_i": 2063,
+      "after_rule_ii": 2063,
+      "after_stall_aware": 2058,
+      "after_replay_redesign": 99
+    },
+    "remaining_raw_count": 99,
+    "cross_interface_dups_removed": 9,
+    "remaining_dedup_count": 90,
+    "remaining_dedup_by_type": {
+      "orphan_response": 29,
+      "duplicate_tid": 0,
+      "fc_mismatch": 0,
+      "response_timeout": 57,
+      "illegal_transition": 4,
+      "replay_candidate": 0
+    },
+    "fa_per_hour_naive_raw": {
+      "orphan_response": 0.6768,
+      "duplicate_tid": 0.0,
+      "fc_mismatch": 0.0,
+      "response_timeout": 1.4704,
+      "illegal_transition": 0.1634,
+      "replay_candidate": 0.0
+    },
+    "fa_per_hour_independent_dedup": {
+      "orphan_response": 1.0203,
+      "duplicate_tid": 0.0,
+      "fc_mismatch": 0.0,
+      "response_timeout": 2.0054,
+      "illegal_transition": 0.1407,
+      "replay_candidate": 0.0
+    },
+    "fa_per_hour_strictly_oos_dedup": {
+      "orphan_response": 1.0575,
+      "duplicate_tid": 0.0,
+      "fc_mismatch": 0.0,
+      "response_timeout": 2.0785,
+      "illegal_transition": 0.1459,
+      "replay_candidate": 0.0
+    },
+    "total_fa_per_hour_independent_dedup": 3.1664,
+    "total_fa_per_hour_strictly_oos_dedup": 3.2819
+  },
+  "warmup_removal_ablation": {
+    "global_warmup_removed": true,
+    "extra_after_cooldown_by_type": {
+      "orphan_response": 0,
+      "duplicate_tid": 0,
+      "fc_mismatch": 0,
+      "response_timeout": 0,
+      "illegal_transition": 0,
+      "replay_candidate": 0
+    },
+    "extra_after_cooldown_total": 0,
+    "extra_remaining_by_type": {
+      "orphan_response": 0,
+      "duplicate_tid": 0,
+      "fc_mismatch": 0,
+      "response_timeout": 0,
+      "illegal_transition": 0,
+      "replay_candidate": 0
+    },
+    "extra_remaining_total": 0
+  },
+  "remaining_examples_by_type": {
+    "orphan_response": [
+      {
+        "type": "orphan_response",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 737060,
+        "ts": 1674582910.440881,
+        "client_flow": [
+          "185.175.0.3",
+          50270,
+          "185.175.0.4",
+          502
+        ],
+        "has_prior_syn": true,
+        "syn_info": {
+          "fn": 311697,
+          "ts": 1674569263.748808,
+          "flags": "SYN"
+        },
+        "first_frame_of_flow": {
+          "fn": 311697,
+          "ts": 1674569263.748808,
+          "src": "185.175.0.3:50270",
+          "dst": "185.175.0.4:502",
+          "flags": "SYN",
+          "payload_len": 0
+        },
+        "prior_reqs_on_flow": 1,
+        "prior_resps_on_flow": 2,
+        "prior_timeout_on_same_flow_tid": false,
+        "is_eof_sweep": false,
+        "tid": 5276,
+        "fc": 3,
+        "explanation": "Orphan Modbus response: TID 5276 received without a matching pending request."
+      },
+      {
+        "type": "orphan_response",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 737073,
+        "ts": 1674582910.442779,
+        "client_flow": [
+          "185.175.0.3",
+          50592,
+          "185.175.0.8",
+          502
+        ],
+        "has_prior_syn": true,
+        "syn_info": {
+          "fn": 313422,
+          "ts": 1674569325.073396,
+          "flags": "SYN"
+        },
+        "first_frame_of_flow": {
+          "fn": 313422,
+          "ts": 1674569325.073396,
+          "src": "185.175.0.3:50592",
+          "dst": "185.175.0.8:502",
+          "flags": "SYN",
+          "payload_len": 0
+        },
+        "prior_reqs_on_flow": 1,
+        "prior_resps_on_flow": 2,
+        "prior_timeout_on_same_flow_tid": false,
+        "is_eof_sweep": false,
+        "tid": 47150,
+        "fc": 3,
+        "explanation": "Orphan Modbus response: TID 47150 received without a matching pending request."
+      },
+      {
+        "type": "orphan_response",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 827107,
+        "ts": 1674585844.473468,
+        "client_flow": [
+          "185.175.0.3",
+          56270,
+          "185.175.0.4",
+          502
+        ],
+        "has_prior_syn": true,
+        "syn_info": {
+          "fn": 402497,
+          "ts": 1674572259.339287,
+          "flags": "SYN"
+        },
+        "first_frame_of_flow": {
+          "fn": 402497,
+          "ts": 1674572259.339287,
+          "src": "185.175.0.3:56270",
+          "dst": "185.175.0.4:502",
+          "flags": "SYN",
+          "payload_len": 0
+        },
+        "prior_reqs_on_flow": 1,
+        "prior_resps_on_flow": 2,
+        "prior_timeout_on_same_flow_tid": false,
+        "is_eof_sweep": false,
+        "tid": 8093,
+        "fc": 3,
+        "explanation": "Orphan Modbus response: TID 8093 received without a matching pending request."
+      },
+      {
+        "type": "orphan_response",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 866250,
+        "ts": 1674587141.391146,
+        "client_flow": [
+          "185.175.0.3",
+          58880,
+          "185.175.0.4",
+          502
+        ],
+        "has_prior_syn": true,
+        "syn_info": {
+          "fn": 14951,
+          "ts": 1674559796.189761,
+          "flags": "SYN"
+        },
+        "first_frame_of_flow": {
+          "fn": 14951,
+          "ts": 1674559796.189761,
+          "src": "185.175.0.3:58880",
+          "dst": "185.175.0.4:502",
+          "flags": "SYN",
+          "payload_len": 0
+        },
+        "prior_reqs_on_flow": 2,
+        "prior_resps_on_flow": 3,
+        "prior_timeout_on_same_flow_tid": false,
+        "is_eof_sweep": false,
+        "tid": 9316,
+        "fc": 3,
+        "explanation": "Orphan Modbus response: TID 9316 received without a matching pending request."
+      },
+      {
+        "type": "orphan_response",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 926838,
+        "ts": 1674589096.335795,
+        "client_flow": [
+          "185.175.0.3",
+          34892,
+          "185.175.0.8",
+          502
+        ],
+        "has_prior_syn": true,
+        "syn_info": {
+          "fn": 77391,
+          "ts": 1674561788.936017,
+          "flags": "SYN"
+        },
+        "first_frame_of_flow": {
+          "fn": 77391,
+          "ts": 1674561788.936017,
+          "src": "185.175.0.3:34892",
+          "dst": "185.175.0.8:502",
+          "flags": "SYN",
+          "payload_len": 0
+        },
+        "prior_reqs_on_flow": 2,
+        "prior_resps_on_flow": 3,
+        "prior_timeout_on_same_flow_tid": false,
+        "is_eof_sweep": false,
+        "tid": 53060,
+        "fc": 3,
+        "explanation": "Orphan Modbus response: TID 53060 received without a matching pending request."
+      }
+    ],
+    "duplicate_tid": [],
+    "fc_mismatch": [],
+    "response_timeout": [
+      {
+        "type": "response_timeout",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 299588,
+        "ts": 1674568932.446953,
+        "client_flow": [
+          "185.175.0.3",
+          49714,
+          "185.175.0.8",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 33460,
+        "fc": 3,
+        "explanation": "Modbus request timed out: no response within 46.00s (active=47.14s, TID=33460, FC=3)."
+      },
+      {
+        "type": "response_timeout",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 299702,
+        "ts": 1674568942.647571,
+        "client_flow": [
+          "185.175.0.3",
+          49716,
+          "185.175.0.8",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 33461,
+        "fc": 3,
+        "explanation": "Modbus request timed out: no response within 46.00s (active=47.33s, TID=33461, FC=3)."
+      },
+      {
+        "type": "response_timeout",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 325463,
+        "ts": 1674569782.680286,
+        "client_flow": [
+          "185.175.0.3",
+          51208,
+          "185.175.0.4",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 57985,
+        "fc": 3,
+        "explanation": "Modbus request timed out: no response within 46.00s (active=46.79s, TID=57985, FC=3)."
+      },
+      {
+        "type": "response_timeout",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 325468,
+        "ts": 1674569782.680286,
+        "client_flow": [
+          "185.175.0.3",
+          51404,
+          "185.175.0.8",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 34258,
+        "fc": 3,
+        "explanation": "Modbus request timed out: no response within 46.00s (active=46.38s, TID=34258, FC=3)."
+      },
+      {
+        "type": "response_timeout",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 325577,
+        "ts": 1674569792.871502,
+        "client_flow": [
+          "185.175.0.3",
+          51210,
+          "185.175.0.4",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 57986,
+        "fc": 3,
+        "explanation": "Modbus request timed out: no response within 46.00s (active=46.97s, TID=57986, FC=3)."
+      }
+    ],
+    "illegal_transition": [
+      {
+        "type": "illegal_transition",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 338132,
+        "ts": 1674570181.816158,
+        "client_flow": [
+          "185.175.0.3",
+          52204,
+          "185.175.0.8",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 34633,
+        "fc": 3,
+        "explanation": "Illegal Function Code transition sequence observed: FC 4 -> FC 3."
+      },
+      {
+        "type": "illegal_transition",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 865705,
+        "ts": 1674587092.873516,
+        "client_flow": [
+          "185.175.0.3",
+          58874,
+          "185.175.0.4",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 9313,
+        "fc": 3,
+        "explanation": "Illegal Function Code transition sequence observed: FC 4 -> FC 3."
+      },
+      {
+        "type": "illegal_transition",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 865710,
+        "ts": 1674587092.873804,
+        "client_flow": [
+          "185.175.0.3",
+          59106,
+          "185.175.0.8",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 51160,
+        "fc": 3,
+        "explanation": "Illegal Function Code transition sequence observed: FC 4 -> FC 3."
+      },
+      {
+        "type": "illegal_transition",
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-16.pcap",
+        "frame_number": 961550,
+        "ts": 1674627878.744209,
+        "client_flow": [
+          "185.175.0.3",
+          58674,
+          "185.175.0.8",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 25312,
+        "fc": 3,
+        "explanation": "Illegal Function Code transition sequence observed: FC 4 -> FC 3."
+      },
+      {
+        "type": "illegal_transition",
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-16.pcap",
+        "frame_number": 132339,
+        "ts": 1674587092.873523,
+        "client_flow": [
+          "185.175.0.3",
+          58874,
+          "185.175.0.4",
+          502
+        ],
+        "has_prior_syn": true,
+        "is_eof_sweep": false,
+        "tid": 9313,
+        "fc": 3,
+        "explanation": "Illegal Function Code transition sequence observed: FC 4 -> FC 3."
+      }
+    ],
+    "replay_candidate": []
+  },
+  "illegal_transitions_audit": {
+    "legacy_2file_count": 8,
+    "legacy_2file_events": [
+      {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-16.pcap",
+        "frame_number": 132339,
+        "ts": 1674587092.873523,
+        "flow": [
+          "185.175.0.3",
+          58874,
+          "185.175.0.4",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.4",
+        "tid": 9313,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "nw-14"
+      },
+      {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-16.pcap",
+        "frame_number": 132344,
+        "ts": 1674587092.873809,
+        "flow": [
+          "185.175.0.3",
+          59106,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 51160,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "nw-14"
+      },
+      {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-17.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-17.pcap",
+        "frame_number": 262398,
+        "ts": 1674627878.744216,
+        "flow": [
+          "185.175.0.3",
+          58674,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 25312,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "nw-14"
+      },
+      {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-17.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-17.pcap",
+        "frame_number": 814262,
+        "ts": 1674645245.102434,
+        "flow": [
+          "185.175.0.3",
+          35044,
+          "185.175.0.5",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.5",
+        "tid": 1831,
+        "prev_fc": 1,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "nw-14"
+      },
+      {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 338132,
+        "ts": 1674570181.816158,
+        "flow": [
+          "185.175.0.3",
+          52204,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 34633,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "scada-13"
+      },
+      {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 865705,
+        "ts": 1674587092.873516,
+        "flow": [
+          "185.175.0.3",
+          58874,
+          "185.175.0.4",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.4",
+        "tid": 9313,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "scada-13"
+      },
+      {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 865710,
+        "ts": 1674587092.873804,
+        "flow": [
+          "185.175.0.3",
+          59106,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 51160,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "scada-13"
+      },
+      {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-16.pcap",
+        "frame_number": 961550,
+        "ts": 1674627878.744209,
+        "flow": [
+          "185.175.0.3",
+          58674,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 25312,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "scada-13"
+      }
+    ],
+    "legacy_bigrams_nw14": {
+      "185.175.0.3->185.175.0.4": {
+        "1->1": 7363,
+        "1->2": 7363,
+        "1->3": 1,
+        "2->3": 7362,
+        "3->3": 21,
+        "3->4": 7365,
+        "4->1": 7308,
+        "4->5": 34,
+        "4->6": 23,
+        "5->1": 32,
+        "5->3": 2,
+        "6->1": 23
+      },
+      "185.175.0.3->185.175.0.5": {
+        "1->1": 7443,
+        "1->2": 7443,
+        "2->3": 7442,
+        "3->4": 7443,
+        "4->1": 7372,
+        "4->5": 31,
+        "4->6": 40,
+        "5->1": 31,
+        "6->1": 40
+      },
+      "185.175.0.3->185.175.0.8": {
+        "1->1": 5147,
+        "1->2": 5147,
+        "1->3": 3,
+        "2->3": 5146,
+        "3->3": 8376,
+        "3->4": 5150,
+        "4->1": 5090,
+        "4->5": 30,
+        "4->6": 30,
+        "5->1": 30,
+        "6->1": 30
+      }
+    },
+    "legacy_bigrams_sc13": {
+      "185.175.0.3->185.175.0.4": {
+        "1->1": 7316,
+        "1->2": 7316,
+        "2->3": 7315,
+        "3->3": 16,
+        "3->4": 7317,
+        "4->1": 7258,
+        "4->5": 38,
+        "4->6": 21,
+        "5->1": 37,
+        "5->3": 1,
+        "6->1": 21
+      },
+      "185.175.0.3->185.175.0.5": {
+        "1->1": 7357,
+        "1->2": 7356,
+        "1->3": 2,
+        "2->3": 7355,
+        "3->4": 7358,
+        "4->1": 7193,
+        "4->5": 27,
+        "4->6": 138,
+        "5->1": 27,
+        "6->1": 138
+      },
+      "185.175.0.3->185.175.0.8": {
+        "1->1": 7319,
+        "1->2": 7319,
+        "1->3": 1,
+        "2->3": 7318,
+        "3->3": 16,
+        "3->4": 7320,
+        "4->1": 7217,
+        "4->5": 46,
+        "4->6": 57,
+        "5->1": 46,
+        "6->1": 57
+      }
+    },
+    "chronological_3file_train_files": [
+      "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-13.pcap",
+      "benign/network-wide-pcap-capture/network-wide/network-wide-normal-14.pcap",
+      "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-14.pcap"
+    ],
+    "chronological_3file_excluded_future_or_overlapping": [
+      "network-wide-normal-15.pcap (overlaps test scada-15)",
+      "Jan 26-31 benign captures (post-test future)"
+    ],
+    "chronological_3file_bigrams": {
+      "185.175.0.3->185.175.0.4": {
+        "1->1": 22171,
+        "1->2": 22170,
+        "1->3": 3,
+        "2->3": 22168,
+        "3->3": 63,
+        "3->4": 22177,
+        "4->1": 21998,
+        "4->5": 110,
+        "4->6": 69,
+        "5->1": 106,
+        "5->3": 4,
+        "6->1": 69
+      },
+      "185.175.0.3->185.175.0.5": {
+        "1->1": 22380,
+        "1->2": 22379,
+        "1->3": 2,
+        "2->3": 22376,
+        "3->4": 22382,
+        "4->1": 22068,
+        "4->3": 1,
+        "4->5": 99,
+        "4->6": 214,
+        "5->1": 99,
+        "6->1": 214
+      },
+      "185.175.0.3->185.175.0.8": {
+        "1->1": 17739,
+        "1->2": 17738,
+        "1->3": 7,
+        "2->3": 17735,
+        "3->3": 16774,
+        "3->4": 17745,
+        "4->1": 17532,
+        "4->5": 92,
+        "4->6": 121,
+        "5->1": 92,
+        "6->1": 121
+      }
+    },
+    "retrained_raw_count": 7,
+    "retrained_emitted_count": 7,
+    "retrained_dedup_count": 4,
+    "retrained_events": [
+      {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-16.pcap",
+        "frame_number": 132339,
+        "ts": 1674587092.873523,
+        "flow": [
+          "185.175.0.3",
+          58874,
+          "185.175.0.4",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.4",
+        "tid": 9313,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "CIC_3file_chrono"
+      },
+      {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-16.pcap",
+        "frame_number": 132344,
+        "ts": 1674587092.873809,
+        "flow": [
+          "185.175.0.3",
+          59106,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 51160,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "CIC_3file_chrono"
+      },
+      {
+        "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-17.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\network-wide-pcap-capture\\network-wide\\network-wide-normal-17.pcap",
+        "frame_number": 262398,
+        "ts": 1674627878.744216,
+        "flow": [
+          "185.175.0.3",
+          58674,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 25312,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "CIC_3file_chrono"
+      },
+      {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 338132,
+        "ts": 1674570181.816158,
+        "flow": [
+          "185.175.0.3",
+          52204,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 34633,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "CIC_3file_chrono"
+      },
+      {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 865705,
+        "ts": 1674587092.873516,
+        "flow": [
+          "185.175.0.3",
+          58874,
+          "185.175.0.4",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.4",
+        "tid": 9313,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "CIC_3file_chrono"
+      },
+      {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-15.pcap",
+        "frame_number": 865710,
+        "ts": 1674587092.873804,
+        "flow": [
+          "185.175.0.3",
+          59106,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 51160,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "CIC_3file_chrono"
+      },
+      {
+        "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-16.pcap",
+        "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\benign\\scada-hmi\\scada-hmi-network-capture\\veth5bbeaa2-normal-16.pcap",
+        "frame_number": 961550,
+        "ts": 1674627878.744209,
+        "flow": [
+          "185.175.0.3",
+          58674,
+          "185.175.0.8",
+          502
+        ],
+        "pair": "185.175.0.3->185.175.0.8",
+        "tid": 25312,
+        "prev_fc": 4,
+        "curr_fc": 3,
+        "learned_bigrams": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "emitted_after_cooldown": true,
+        "training_source": "CIC_3file_chrono"
+      }
+    ]
+  },
+  "revised_gate_c_g6": {
+    "accounting_exact": true,
+    "zero_clean_replay": true,
+    "every_remaining_explained": true,
+    "g6_pass": true
+  },
+  "elapsed_s": 579.52
+}

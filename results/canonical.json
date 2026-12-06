@@ -1,0 +1,84 @@
+{
+  "anchors": {
+    "passed": 24,
+    "total": 24,
+    "all_pass": true
+  },
+  "tshark_identity": {
+    "binary": "E:\\Wireshark\\tshark.exe",
+    "version_line": "TShark (Wireshark) 4.6.9 (v4.6.9-0-g2d548b197c75).",
+    "verified": true
+  },
+  "section_a_pytest": {
+    "returncode": 0,
+    "passed": 136,
+    "failed": 0,
+    "errors": 0,
+    "pass": true
+  },
+  "section_b_clean_hours": {
+    "independent_clean_hours": 28.4233,
+    "strictly_oos_h": 27.4234
+  },
+  "section_c_stalls": {
+    "stalls_total": 88,
+    "non_monotonic": 0,
+    "pass": true
+  },
+  "section_d_replay": {
+    "clean_raw": 0,
+    "clean_emitted": 0,
+    "pass": true
+  },
+  "section_e_fsm": {
+    "accounting_ok": true,
+    "clean_replay_alerts": 0,
+    "every_remaining_explained": true,
+    "independent_clean_hours": 28.4233,
+    "strictly_oos_hours": 27.4234,
+    "remaining_raw_count": 99,
+    "remaining_dedup_count": 90,
+    "total_fa_per_hour_independent_dedup": 3.1664,
+    "pass": true
+  },
+  "section_f_g5": {
+    "complete": true,
+    "coverage": "310/310 (140 Frazao + 170 CIC)",
+    "files_passed_asserts": 310,
+    "files_total": 310,
+    "corpus_delta": 644946,
+    "recovered": 645180,
+    "responses": 1655272,
+    "excess": -1010092,
+    "rhs_identity": -1010092,
+    "other": 0,
+    "other_threshold": 644.946,
+    "identity_exact": true,
+    "pass": true
+  },
+  "section_g_anomalies": {
+    "total_flagged": 1657,
+    "mbap_length_inconsistent": 1551,
+    "byte_count_inconsistent": 106,
+    "rule_b_sum": 1657,
+    "outside_everything": 0,
+    "fdi_matched_rows": 53,
+    "fdi_total_rows": 54,
+    "pass": true
+  },
+  "section_h_byte_recovery": {
+    "total_sampled": 50,
+    "total_exact_matches": 50,
+    "strata_count": 3,
+    "pass": true
+  },
+  "section_i_smoke": {
+    "synth_runs": 12,
+    "lemay_captures": 3,
+    "pass": true
+  },
+  "section_j_lint": {
+    "violations_count": 0,
+    "pass": true
+  }
+}

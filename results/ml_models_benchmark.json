@@ -1,0 +1,222 @@
+{
+  "generated_utc": "2026-11-22T14:13:07+00:00",
+  "total_runtime_s": 83.61,
+  "clean_test_packets": 20000,
+  "clean_duration_hours": 0.7844,
+  "false_alarm_rates_per_hour": {
+    "Isolation Forest (0.5%)": 99.44,
+    "Isolation Forest (Zero-FA)": 0.0,
+    "One-Class SVM (0.5%)": 138.96,
+    "One-Class SVM (Zero-FA)": 2.55,
+    "Autoencoder (MLP 99.5%)": 149.16,
+    "Autoencoder (MLP Zero-FA)": 1.27,
+    "Markov Sequence Model": 0.0,
+    "Random Forest (Supervised)": 1.27,
+    "Hybrid Detection Engine (Ours)": 0.0
+  },
+  "measured_streaming_latencies": {
+    "Isolation Forest (0.5%)": {
+      "latency_us": 20134.46,
+      "throughput_pps": 49.7
+    },
+    "Isolation Forest (Zero-FA)": {
+      "latency_us": 20134.46,
+      "throughput_pps": 49.7
+    },
+    "One-Class SVM (0.5%)": {
+      "latency_us": 385.32,
+      "throughput_pps": 2595.2
+    },
+    "One-Class SVM (Zero-FA)": {
+      "latency_us": 385.32,
+      "throughput_pps": 2595.2
+    },
+    "Autoencoder (MLP 99.5%)": {
+      "latency_us": 320.88,
+      "throughput_pps": 3116.5
+    },
+    "Autoencoder (MLP Zero-FA)": {
+      "latency_us": 320.88,
+      "throughput_pps": 3116.5
+    },
+    "Markov Sequence Model": {
+      "latency_us": 11.02,
+      "throughput_pps": 90762.8
+    },
+    "Random Forest (Supervised)": {
+      "latency_us": 9678.83,
+      "throughput_pps": 103.3
+    },
+    "Hybrid Detection Engine (Ours)": {
+      "latency_us": 177.97,
+      "throughput_pps": 5618.8
+    }
+  },
+  "scenarios": {
+    "modbusQueryFlooding": {
+      "dataset": "Frazao Testbed",
+      "packets_evaluated": 5000,
+      "isolation_forest": {
+        "detected": true,
+        "anomaly_rate": 0.3444,
+        "detected_zero_fa": false
+      },
+      "one_class_svm": {
+        "detected": true,
+        "anomaly_rate": 0.95,
+        "detected_zero_fa": true
+      },
+      "autoencoder_mlp": {
+        "detected": true,
+        "anomaly_rate": 0.9518,
+        "detected_zero_fa": true
+      },
+      "markov_sequence": {
+        "detected": false,
+        "anomaly_rate": 0.0
+      },
+      "random_forest": {
+        "detected": true,
+        "anomaly_rate": 0.5646
+      },
+      "hybrid_engine": {
+        "detected": true,
+        "confirmed_incidents": 49,
+        "raw_alerts": 75,
+        "anomaly_rate": 0.0098
+      }
+    },
+    "modbusQuery2Flooding": {
+      "dataset": "Frazao Testbed",
+      "packets_evaluated": 5000,
+      "isolation_forest": {
+        "detected": true,
+        "anomaly_rate": 0.0304,
+        "detected_zero_fa": false
+      },
+      "one_class_svm": {
+        "detected": true,
+        "anomaly_rate": 0.2328,
+        "detected_zero_fa": true
+      },
+      "autoencoder_mlp": {
+        "detected": true,
+        "anomaly_rate": 0.5718,
+        "detected_zero_fa": true
+      },
+      "markov_sequence": {
+        "detected": false,
+        "anomaly_rate": 0.0
+      },
+      "random_forest": {
+        "detected": true,
+        "anomaly_rate": 0.0002
+      },
+      "hybrid_engine": {
+        "detected": true,
+        "confirmed_incidents": 23,
+        "raw_alerts": 26,
+        "anomaly_rate": 0.0046
+      }
+    },
+    "mitm": {
+      "dataset": "Frazao Testbed",
+      "packets_evaluated": 12752,
+      "isolation_forest": {
+        "detected": true,
+        "anomaly_rate": 0.0067,
+        "detected_zero_fa": false
+      },
+      "one_class_svm": {
+        "detected": true,
+        "anomaly_rate": 0.0068,
+        "detected_zero_fa": true
+      },
+      "autoencoder_mlp": {
+        "detected": true,
+        "anomaly_rate": 0.0069,
+        "detected_zero_fa": true
+      },
+      "markov_sequence": {
+        "detected": false,
+        "anomaly_rate": 0.0
+      },
+      "random_forest": {
+        "detected": true,
+        "anomaly_rate": 0.0001
+      },
+      "hybrid_engine": {
+        "detected": true,
+        "confirmed_incidents": 46,
+        "raw_alerts": 46,
+        "anomaly_rate": 0.0036
+      }
+    },
+    "cic_compromised_ied": {
+      "dataset": "CIC Modbus 2023 (Compromised IED)",
+      "packets_evaluated": 5000,
+      "isolation_forest": {
+        "detected": true,
+        "anomaly_rate": 0.0016,
+        "detected_zero_fa": false
+      },
+      "one_class_svm": {
+        "detected": true,
+        "anomaly_rate": 1.0,
+        "detected_zero_fa": true
+      },
+      "autoencoder_mlp": {
+        "detected": true,
+        "anomaly_rate": 1.0,
+        "detected_zero_fa": true
+      },
+      "markov_sequence": {
+        "detected": true,
+        "anomaly_rate": 0.5
+      },
+      "random_forest": {
+        "detected": true,
+        "anomaly_rate": 0.0998
+      },
+      "hybrid_engine": {
+        "detected": true,
+        "confirmed_incidents": 528,
+        "raw_alerts": 552,
+        "anomaly_rate": 0.1056
+      }
+    },
+    "cic_compromised_scada": {
+      "dataset": "CIC Modbus 2023 (Compromised SCADA)",
+      "packets_evaluated": 5000,
+      "isolation_forest": {
+        "detected": true,
+        "anomaly_rate": 0.0812,
+        "detected_zero_fa": false
+      },
+      "one_class_svm": {
+        "detected": true,
+        "anomaly_rate": 1.0,
+        "detected_zero_fa": true
+      },
+      "autoencoder_mlp": {
+        "detected": true,
+        "anomaly_rate": 1.0,
+        "detected_zero_fa": true
+      },
+      "markov_sequence": {
+        "detected": true,
+        "anomaly_rate": 0.5088
+      },
+      "random_forest": {
+        "detected": true,
+        "anomaly_rate": 0.0988
+      },
+      "hybrid_engine": {
+        "detected": true,
+        "confirmed_incidents": 275,
+        "raw_alerts": 324,
+        "anomaly_rate": 0.055
+      }
+    }
+  }
+}

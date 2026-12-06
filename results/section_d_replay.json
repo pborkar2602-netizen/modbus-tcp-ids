@@ -1,0 +1,662 @@
+{
+  "learned_pair_tid_modes": [
+    {
+      "train_set": "Frazao_clean_6h",
+      "pair": "172.27.224.251->172.27.224.250",
+      "n_requests": 7450,
+      "unique_tids": 1,
+      "min_tid": 1,
+      "max_tid": 1,
+      "transitions": 7449,
+      "strict_inc_cnt": 0,
+      "share_increasing": 0.0,
+      "repeat_cnt": 7449,
+      "backward_cnt": 0,
+      "reset_to_1_cnt": 0,
+      "learned_backward_window": 0,
+      "tid_mode": "static",
+      "replay_rule_status": "not applicable (static TID)"
+    },
+    {
+      "train_set": "Frazao_clean_6h",
+      "pair": "172.27.224.70->172.27.224.250",
+      "n_requests": 68106,
+      "unique_tids": 1,
+      "min_tid": 0,
+      "max_tid": 0,
+      "transitions": 68105,
+      "strict_inc_cnt": 0,
+      "share_increasing": 0.0,
+      "repeat_cnt": 68105,
+      "backward_cnt": 0,
+      "reset_to_1_cnt": 0,
+      "learned_backward_window": 0,
+      "tid_mode": "static",
+      "replay_rule_status": "not applicable (static TID)"
+    },
+    {
+      "train_set": "CIC_3file_train",
+      "pair": "185.175.0.3->185.175.0.4",
+      "n_requests": 111111,
+      "unique_tids": 56196,
+      "min_tid": 0,
+      "max_tid": 65535,
+      "transitions": 111108,
+      "strict_inc_cnt": 111104,
+      "share_increasing": 0.999964,
+      "repeat_cnt": 0,
+      "backward_cnt": 4,
+      "reset_to_1_cnt": 4,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    },
+    {
+      "train_set": "CIC_3file_train",
+      "pair": "185.175.0.3->185.175.0.5",
+      "n_requests": 112217,
+      "unique_tids": 56352,
+      "min_tid": 0,
+      "max_tid": 65535,
+      "transitions": 112214,
+      "strict_inc_cnt": 112210,
+      "share_increasing": 0.999964,
+      "repeat_cnt": 0,
+      "backward_cnt": 4,
+      "reset_to_1_cnt": 4,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    },
+    {
+      "train_set": "CIC_3file_train",
+      "pair": "185.175.0.3->185.175.0.8",
+      "n_requests": 105699,
+      "unique_tids": 32532,
+      "min_tid": 0,
+      "max_tid": 65535,
+      "transitions": 105696,
+      "strict_inc_cnt": 105678,
+      "share_increasing": 0.99983,
+      "repeat_cnt": 0,
+      "backward_cnt": 18,
+      "reset_to_1_cnt": 18,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    },
+    {
+      "train_set": "Lemay_polling_only_ref",
+      "pair": "192.168.1.100->192.168.1.101",
+      "n_requests": 1071,
+      "unique_tids": 1071,
+      "min_tid": 1428,
+      "max_tid": 2498,
+      "transitions": 1070,
+      "strict_inc_cnt": 1070,
+      "share_increasing": 1.0,
+      "repeat_cnt": 0,
+      "backward_cnt": 0,
+      "reset_to_1_cnt": 0,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    },
+    {
+      "train_set": "Lemay_polling_only_ref",
+      "pair": "192.168.1.100->192.168.1.102",
+      "n_requests": 1071,
+      "unique_tids": 1071,
+      "min_tid": 1428,
+      "max_tid": 2498,
+      "transitions": 1070,
+      "strict_inc_cnt": 1070,
+      "share_increasing": 1.0,
+      "repeat_cnt": 0,
+      "backward_cnt": 0,
+      "reset_to_1_cnt": 0,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    },
+    {
+      "train_set": "Lemay_polling_only_ref",
+      "pair": "192.168.1.100->192.168.1.103",
+      "n_requests": 1071,
+      "unique_tids": 1071,
+      "min_tid": 1428,
+      "max_tid": 2498,
+      "transitions": 1070,
+      "strict_inc_cnt": 1070,
+      "share_increasing": 1.0,
+      "repeat_cnt": 0,
+      "backward_cnt": 0,
+      "reset_to_1_cnt": 0,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    },
+    {
+      "train_set": "Lemay_polling_only_ref",
+      "pair": "192.168.1.100->192.168.1.104",
+      "n_requests": 1071,
+      "unique_tids": 1071,
+      "min_tid": 1428,
+      "max_tid": 2498,
+      "transitions": 1070,
+      "strict_inc_cnt": 1070,
+      "share_increasing": 1.0,
+      "repeat_cnt": 0,
+      "backward_cnt": 0,
+      "reset_to_1_cnt": 0,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    },
+    {
+      "train_set": "Lemay_polling_only_ref",
+      "pair": "192.168.1.100->192.168.1.105",
+      "n_requests": 1071,
+      "unique_tids": 1071,
+      "min_tid": 1428,
+      "max_tid": 2498,
+      "transitions": 1070,
+      "strict_inc_cnt": 1070,
+      "share_increasing": 1.0,
+      "repeat_cnt": 0,
+      "backward_cnt": 0,
+      "reset_to_1_cnt": 0,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    },
+    {
+      "train_set": "Lemay_polling_only_ref",
+      "pair": "192.168.1.100->192.168.1.106",
+      "n_requests": 1071,
+      "unique_tids": 1071,
+      "min_tid": 1428,
+      "max_tid": 2498,
+      "transitions": 1070,
+      "strict_inc_cnt": 1070,
+      "share_increasing": 1.0,
+      "repeat_cnt": 0,
+      "backward_cnt": 0,
+      "reset_to_1_cnt": 0,
+      "learned_backward_window": 0,
+      "tid_mode": "incrementing",
+      "replay_rule_status": "active (<65536 lookback + backward check)"
+    }
+  ],
+  "clean_validation_files": [
+    {
+      "rel_path": "captures1_v2/clean/eth2dump-clean-0,5h_1.pcap",
+      "raw_replay_candidates": 0,
+      "emitted_replay_alerts": 0,
+      "completed_transactions": 6372,
+      "pair_modes": {
+        "172.27.224.251->172.27.224.250": "static (not applicable)",
+        "172.27.224.70->172.27.224.250": "static (not applicable)"
+      },
+      "alerts": []
+    },
+    {
+      "rel_path": "captures1_v2/clean/eth2dump-clean-1h_1.pcap",
+      "raw_replay_candidates": 0,
+      "emitted_replay_alerts": 0,
+      "completed_transactions": 12752,
+      "pair_modes": {
+        "172.27.224.251->172.27.224.250": "static (not applicable)",
+        "172.27.224.70->172.27.224.250": "static (not applicable)"
+      },
+      "alerts": []
+    },
+    {
+      "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-16.pcap",
+      "raw_replay_candidates": 0,
+      "emitted_replay_alerts": 0,
+      "completed_transactions": 107372,
+      "pair_modes": {
+        "185.175.0.3->185.175.0.4": "incrementing",
+        "185.175.0.3->185.175.0.5": "incrementing",
+        "185.175.0.3->185.175.0.8": "incrementing"
+      },
+      "alerts": []
+    },
+    {
+      "rel_path": "benign/network-wide-pcap-capture/network-wide/network-wide-normal-17.pcap",
+      "raw_replay_candidates": 0,
+      "emitted_replay_alerts": 0,
+      "completed_transactions": 107269,
+      "pair_modes": {
+        "185.175.0.3->185.175.0.4": "incrementing",
+        "185.175.0.3->185.175.0.5": "incrementing",
+        "185.175.0.3->185.175.0.8": "incrementing"
+      },
+      "alerts": []
+    },
+    {
+      "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-15.pcap",
+      "raw_replay_candidates": 0,
+      "emitted_replay_alerts": 0,
+      "completed_transactions": 110296,
+      "pair_modes": {
+        "185.175.0.3->185.175.0.4": "incrementing",
+        "185.175.0.3->185.175.0.5": "incrementing",
+        "185.175.0.3->185.175.0.8": "incrementing"
+      },
+      "alerts": []
+    },
+    {
+      "rel_path": "benign/scada-hmi/scada-hmi-network-capture/veth5bbeaa2-normal-16.pcap",
+      "raw_replay_candidates": 0,
+      "emitted_replay_alerts": 0,
+      "completed_transactions": 110346,
+      "pair_modes": {
+        "185.175.0.3->185.175.0.4": "incrementing",
+        "185.175.0.3->185.175.0.5": "incrementing",
+        "185.175.0.3->185.175.0.8": "incrementing"
+      },
+      "alerts": []
+    }
+  ],
+  "clean_total_raw_replay": 0,
+  "clean_total_emitted_replay": 0,
+  "clean_zero_pass": true,
+  "cic_scada_replay_diagnostic": {
+    "total_scada_replay_log_rows": 1880,
+    "total_scada_replay_intervals": 940,
+    "diagnostic_pcap": "attack/compromised-scada/ied1b/ied1b-network-captures/vethc76bd3f-7.pcap",
+    "diagnostic_pcap_provenance": {
+      "rel_path": "attack/compromised-scada/ied1b/ied1b-network-captures/vethc76bd3f-7.pcap",
+      "abs_path": "E:\\MODBUS\\Modbus Dataset\\Modbus Dataset\\attack\\compromised-scada\\ied1b\\ied1b-network-captures\\vethc76bd3f-7.pcap",
+      "size_bytes": 13361339,
+      "sha256_16": "9d769520e2976ca8"
+    },
+    "pcap_t_start": 1679445189.618588,
+    "pcap_t_end": 1679457374.633222,
+    "overlapping_log_rows_count": 20,
+    "overlapping_intervals_for_185_175_0_5": [
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679447799.461,
+        "end": 1679447799.461,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679447799.462,
+        "end": 1679447799.462,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679447799.462,
+        "end": 1679447799.462,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679447799.462,
+        "end": 1679447799.463,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679447799.463,
+        "end": 1679447799.463,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679456485.375,
+        "end": 1679456485.375,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679456485.375,
+        "end": 1679456485.375,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679456485.375,
+        "end": 1679456485.376,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679456485.376,
+        "end": 1679456485.376,
+        "partnered": true
+      },
+      {
+        "target_ip": "185.175.0.5",
+        "start": 1679456485.376,
+        "end": 1679456485.376,
+        "partnered": true
+      }
+    ],
+    "fsm_raw_replay_candidates": 4140,
+    "fsm_emitted_replay_alerts": 12,
+    "alerts_inside_replay_windows": 1,
+    "alerts_outside_replay_windows": 11,
+    "sample_alerts": [
+      {
+        "frame_number": 54186,
+        "ts": 1679450679.465677,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 0,
+        "fc": 1,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_backward",
+          "transaction_id=0",
+          "last_tid=23425",
+          "prior_completed_ts=1679449419.464674",
+          "replay_ts=1679450679.465677"
+        ]
+      },
+      {
+        "frame_number": 79651,
+        "ts": 1679453259.471739,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 0,
+        "fc": 1,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_backward",
+          "transaction_id=0",
+          "last_tid=25964",
+          "prior_completed_ts=1679446599.458691",
+          "replay_ts=1679453259.471739"
+        ]
+      },
+      {
+        "frame_number": 94432,
+        "ts": 1679454759.4751,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 5,
+        "fc": 5,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_repeated",
+          "transaction_id=5",
+          "last_tid=27437",
+          "prior_completed_ts=1679454759.474934",
+          "replay_ts=1679454759.475100"
+        ]
+      },
+      {
+        "frame_number": 95687,
+        "ts": 1679454764.653368,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 5,
+        "fc": 5,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_repeated",
+          "transaction_id=5",
+          "last_tid=27442",
+          "prior_completed_ts=1679454763.638751",
+          "replay_ts=1679454764.653368"
+        ]
+      },
+      {
+        "frame_number": 96934,
+        "ts": 1679454769.777404,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 5,
+        "fc": 5,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_repeated",
+          "transaction_id=5",
+          "last_tid=27447",
+          "prior_completed_ts=1679454768.769234",
+          "replay_ts=1679454769.777404"
+        ]
+      },
+      {
+        "frame_number": 98553,
+        "ts": 1679454774.957356,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 5,
+        "fc": 5,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_repeated",
+          "transaction_id=5",
+          "last_tid=27452",
+          "prior_completed_ts=1679454773.949321",
+          "replay_ts=1679454774.957356"
+        ]
+      },
+      {
+        "frame_number": 107174,
+        "ts": 1679454780.653365,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 5,
+        "fc": 5,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_repeated",
+          "transaction_id=5",
+          "last_tid=27457",
+          "prior_completed_ts=1679454779.628389",
+          "replay_ts=1679454780.653365"
+        ]
+      },
+      {
+        "frame_number": 115879,
+        "ts": 1679454786.249334,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 5,
+        "fc": 5,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_repeated",
+          "transaction_id=5",
+          "last_tid=27464",
+          "prior_completed_ts=1679454785.234250",
+          "replay_ts=1679454786.249334"
+        ]
+      },
+      {
+        "frame_number": 127361,
+        "ts": 1679454791.989269,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 5,
+        "fc": 5,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_repeated",
+          "transaction_id=5",
+          "last_tid=27472",
+          "prior_completed_ts=1679454790.993304",
+          "replay_ts=1679454791.989269"
+        ]
+      },
+      {
+        "frame_number": 128504,
+        "ts": 1679454797.101357,
+        "src": "185.175.0.3",
+        "dst": "185.175.0.5",
+        "tid": 5,
+        "fc": 5,
+        "evidence": [
+          "anomaly=replay_candidate",
+          "tid_mode=incrementing",
+          "reason=tid_repeated",
+          "transaction_id=5",
+          "last_tid=27477",
+          "prior_completed_ts=1679454796.094941",
+          "replay_ts=1679454797.101357"
+        ]
+      }
+    ],
+    "wire_requests_near_replay_windows_count": 21,
+    "wire_requests_near_replay_sample": [
+      {
+        "fn": 25722,
+        "ts": 1679447797.461576,
+        "src": "185.175.0.3:37238",
+        "fc": 3,
+        "tid": 20590
+      },
+      {
+        "fn": 25732,
+        "ts": 1679447797.482819,
+        "src": "185.175.0.3:37242",
+        "fc": 4,
+        "tid": 20591
+      },
+      {
+        "fn": 25742,
+        "ts": 1679447797.504312,
+        "src": "185.175.0.3:37258",
+        "fc": 1,
+        "tid": 20592
+      },
+      {
+        "fn": 25752,
+        "ts": 1679447797.525712,
+        "src": "185.175.0.3:37270",
+        "fc": 1,
+        "tid": 20593
+      },
+      {
+        "fn": 25762,
+        "ts": 1679447797.547104,
+        "src": "185.175.0.3:37272",
+        "fc": 2,
+        "tid": 20594
+      },
+      {
+        "fn": 25772,
+        "ts": 1679447799.460512,
+        "src": "185.175.0.3:34588",
+        "fc": 5,
+        "tid": 5
+      },
+      {
+        "fn": 25778,
+        "ts": 1679447799.460963,
+        "src": "185.175.0.3:34590",
+        "fc": 5,
+        "tid": 5
+      },
+      {
+        "fn": 25786,
+        "ts": 1679447799.461371,
+        "src": "185.175.0.3:34598",
+        "fc": 5,
+        "tid": 5
+      },
+      {
+        "fn": 25792,
+        "ts": 1679447799.461815,
+        "src": "185.175.0.3:34600",
+        "fc": 2,
+        "tid": 11503
+      },
+      {
+        "fn": 25798,
+        "ts": 1679447799.462143,
+        "src": "185.175.0.3:34616",
+        "fc": 1,
+        "tid": 11503
+      },
+      {
+        "fn": 25804,
+        "ts": 1679447799.46251,
+        "src": "185.175.0.3:34628",
+        "fc": 1,
+        "tid": 11503
+      },
+      {
+        "fn": 25812,
+        "ts": 1679447799.462876,
+        "src": "185.175.0.3:34636",
+        "fc": 4,
+        "tid": 11503
+      },
+      {
+        "fn": 25818,
+        "ts": 1679447799.463246,
+        "src": "185.175.0.3:34650",
+        "fc": 3,
+        "tid": 11503
+      },
+      {
+        "fn": 147501,
+        "ts": 1679456485.363318,
+        "src": "185.175.0.3:38572",
+        "fc": 5,
+        "tid": 5
+      },
+      {
+        "fn": 147511,
+        "ts": 1679456485.374352,
+        "src": "185.175.0.3:38576",
+        "fc": 5,
+        "tid": 5
+      },
+      {
+        "fn": 147519,
+        "ts": 1679456485.374644,
+        "src": "185.175.0.3:38592",
+        "fc": 5,
+        "tid": 5
+      },
+      {
+        "fn": 147527,
+        "ts": 1679456485.375078,
+        "src": "185.175.0.3:38600",
+        "fc": 2,
+        "tid": 11509
+      },
+      {
+        "fn": 147537,
+        "ts": 1679456485.375524,
+        "src": "185.175.0.3:38604",
+        "fc": 1,
+        "tid": 11509
+      },
+      {
+        "fn": 147547,
+        "ts": 1679456485.37597,
+        "src": "185.175.0.3:38616",
+        "fc": 1,
+        "tid": 11509
+      },
+      {
+        "fn": 147557,
+        "ts": 1679456485.376392,
+        "src": "185.175.0.3:38622",
+        "fc": 4,
+        "tid": 11509
+      }
+    ]
+  },
+  "elapsed_s": 194.84
+}

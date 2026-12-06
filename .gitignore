@@ -1,0 +1,55 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+*venv*/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+
+# Data & Datasets (never commit raw data, track folder structure via .gitkeep)
+data/raw/**
+!data/raw/**/
+!data/raw/**/.gitkeep
+data/processed/**
+!data/processed/**/
+!data/processed/**/.gitkeep
+data/synthetic/**
+!data/synthetic/**/
+!data/synthetic/**/.gitkeep
+models/**
+!models/**/
+!models/**/.gitkeep
+data/models/
+*.pcap
+*.pcapng
+
+# Tools
+tools/
+
+# Base Documentation (never committed to git)
+Base Doc/
+Base Doc/papers/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+docs/design-ref/
+docs/screenshots/
+
+*.tsbuildinfo
+
+# Local documentation & paper (keep locally only, do not push to GitHub)
+docs/

@@ -1,0 +1,25 @@
+{
+  "_provenance": {
+    "dataset": "frazao",
+    "git_commit": "7d3d63874627f29d87b95a14fe3888aed07290a7",
+    "derivation_formula": "threshold = ceil(k * max_observed_clean_metric), with k=2.0",
+    "calibration_source": "Frazao captures1_v2/clean (clean-0.5h, 1h, 6h)",
+    "date": "2026-11-14",
+    "status": "PROPOSED (Awaiting User Approval)"
+  },
+  "write_burst_window_s": 2.0,
+  "write_burst_max_count": 3,
+  "scan_window_s": 5.0,
+  "scan_max_distinct": 5,
+  "rate_window_s": 2.0,
+  "rate_multiplier": 2.0,
+  "rate_floor_rps": 38.0,
+  "count_retransmissions": false,
+  "alert_cooldown_s": 5.0,
+  "_observed_clean_metrics": {
+    "max_writes_2s": 1,
+    "max_distinct_scan_5s": 1,
+    "max_rps": 19.0,
+    "p99_rps": 5.0
+  }
+}
